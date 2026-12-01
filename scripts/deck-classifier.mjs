@@ -23,6 +23,9 @@ const sum = (q, names) => names.reduce((s, n) => s + (q.get(norm(n)) || 0), 0);
 
 const DRAGAPULT = "多龍巴魯托ex";
 
+/** 規則有變動時加 1：sync-results.mjs 會把之前略過的卡表重新判斷一次 */
+export const CLASSIFIER_VERSION = 2;
+
 /** [slug, (q) => boolean]，順序即優先順序 */
 const RULES = [
   // 多龍系：先判斷特定組合，其餘才歸「其他多龍」
@@ -65,10 +68,9 @@ const RULES = [
   ["wailord", (q) => has(q, "吼鯨王ex", 2)],
   ["darkrai", (q) => has(q, "超級達克萊伊ex", 2)],
   ["malamar", (q) => has(q, "超級烏賊王ex", 2)],
+  ["charizard", (q) => sum(q, ["超級噴火龍Xex", "超級噴火龍Yex"]) >= 2],
   ["mega-diancie", (q) => has(q, "超級蒂安西ex", 2)],
   ["archaludon", (q) => has(q, "鋁鋼橋龍ex", 2)],
-  ["ceruledge", (q) => has(q, "蒼炎刃鬼ex", 2)],
-  ["mega-metagross", (q) => has(q, "大吾的巨金怪ex", 2)],
   ["dragon-diglett", (q) => has(q, "超級龍頭地鼠ex", 2)],
   ["cinccino", (q) => has(q, "奇諾栗鼠ex", 2)],
   ["aegislash", (q) => has(q, "雙劍鞘", 2)],

@@ -33,7 +33,7 @@ export const deckGuides: DeckGuide[] = [
       "鎖鏈糬配合桃歹郎EX讓寶可夢增加傷害",
       "多元工具怪：貓頭夜鷹、土龍軸、喵喵EX、吉雉雞EX確保運作順暢",
     ],
-    favorableSlugs: ["decidueye", "cryogonal", "grimmsnarl", "archaludon", "aegislash", "ceruledge"],
+    favorableSlugs: ["decidueye", "cryogonal", "grimmsnarl", "archaludon", "aegislash"],
     unfavorableSlugs: ["mega-diancie", "slowking", "alakazam", "hua-yin", "zamazenta-trevenant", "garchomp", "lucario", "tera-box", "clefairy-grass-box", "crustle", "dragon-diglett"],
   },
   {
@@ -105,7 +105,7 @@ export const deckGuides: DeckGuide[] = [
       "支援者投入赤松可快速完成猛雷鼓EX招式能量需求、席蘭滿足鋪場需求",
       "多元工具怪：喵喵EX、吉雉雞EX、袋獸EX確保運作順暢",
     ],
-    favorableSlugs: ["mega-metagross", "aegislash"],
+    favorableSlugs: ["aegislash"],
     unfavorableSlugs: ["zoroark", "grimmsnarl"],
   },
   // 電系
@@ -252,7 +252,7 @@ export const deckGuides: DeckGuide[] = [
       "投入雷吉奇卡斯可一回合昏厥多龍巴魯托等太晶寶可夢",
     ],
     favorableSlugs: ["cinccino", "zoroark"],
-    unfavorableSlugs: ["ceruledge", "blaziken-dragapult"],
+    unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
     slug: "decidueye",
@@ -266,8 +266,8 @@ export const deckGuides: DeckGuide[] = [
       "投入擔架、聖灰、釣竿Max、水蓮等訓練家卡以快速回收棄牌區寶可夢",
       "多元工具怪：喵喵EX、吉雉雞EX、土龍軸、確保運作順暢",
     ],
-    favorableSlugs: ["mega-metagross", "cinccino"],
-    unfavorableSlugs: ["ceruledge", "blaziken-dragapult"],
+    favorableSlugs: ["cinccino"],
+    unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
     slug: "honey-serpent",
@@ -281,8 +281,8 @@ export const deckGuides: DeckGuide[] = [
       "投入白蕾亞可避免被對手2-2-2拿取所有獎賞卡，後期落後有機會反轉局勢",
       "大量抽濾：喵喵EX、吉雉雞EX、草碰特性、確保運作順暢",
     ],
-    favorableSlugs: ["mega-metagross", "aegislash"],
-    unfavorableSlugs: ["ceruledge", "blaziken-dragapult"],
+    favorableSlugs: ["aegislash"],
+    unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
     slug: "crustle",
@@ -296,7 +296,7 @@ export const deckGuides: DeckGuide[] = [
       "投入薄霧、硬岩鬥能量以對抗胡地招式、多龍點傷、願增猿招式",
       "投入鬥碰可針對攜帶大量有特性寶可夢牌組",
     ],
-    favorableSlugs: ["mega-metagross", "dragonite"],
+    favorableSlugs: ["dragonite"],
     unfavorableSlugs: ["zoroark", "gou-zan-gou"],
   },
   {
@@ -312,7 +312,7 @@ export const deckGuides: DeckGuide[] = [
       "聖灰、夜間擔架回收棄牌區寶可夢，避免後期被斷檔",
     ],
     favorableSlugs: ["toucannon", "bellibolt"],
-    unfavorableSlugs: ["ceruledge", "blaziken-dragapult"],
+    unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
     slug: "beedrill-arboliva",
@@ -326,7 +326,7 @@ export const deckGuides: DeckGuide[] = [
       "多元工具怪：喵喵EX、吉雉雞EX、土龍軸確保運作順暢",
     ],
     favorableSlugs: ["mega-kangaskhan", "wailord"],
-    unfavorableSlugs: ["ceruledge", "blaziken-dragapult"],
+    unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
     slug: "tera-box",
@@ -356,7 +356,7 @@ export const deckGuides: DeckGuide[] = [
       "多元工具怪：喵喵EX、吉雉雞EX確保運作順暢",
     ],
     favorableSlugs: ["dragapult-ex", "dragonite"],
-    unfavorableSlugs: ["ceruledge", "malamar"],
+    unfavorableSlugs: ["malamar"],
   },
   {
     slug: "golisopod",
@@ -371,7 +371,7 @@ export const deckGuides: DeckGuide[] = [
       "多元工具怪：土龍軸確保運作順暢",
     ],
     favorableSlugs: ["archaludon", "aegislash"],
-    unfavorableSlugs: ["blaziken-dragapult", "ceruledge"],
+    unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
     slug: "bug-panic",
@@ -401,7 +401,7 @@ export const deckGuides: DeckGuide[] = [
       "青木的手法、火箭隊的拉姆達快速找齊關鍵卡確保運作順暢",
     ],
     favorableSlugs: ["fossil-box", "zoroark"],
-    unfavorableSlugs: ["archaludon", "mega-metagross"],
+    unfavorableSlugs: ["archaludon"],
   },
   {
     slug: "cryogonal",
@@ -415,7 +415,7 @@ export const deckGuides: DeckGuide[] = [
       "衝浪海灘、青木的手法、火箭隊的拉姆達確保運作順暢",
     ],
     favorableSlugs: ["dragonite", "fossil-box"],
-    unfavorableSlugs: ["archaludon", "mega-metagross"],
+    unfavorableSlugs: ["archaludon"],
   },
   {
     slug: "relicanth",
@@ -565,7 +565,7 @@ export const deckGuides: DeckGuide[] = [
       "多元工具怪：喵喵EX、吉雉雞EX確保運作順暢",
     ],
     favorableSlugs: ["toucannon", "festival-dance"],
-    unfavorableSlugs: ["ceruledge", "rayquaza"],
+    unfavorableSlugs: ["rayquaza"],
   },
   // 超系
   {
@@ -624,7 +624,7 @@ export const deckGuides: DeckGuide[] = [
       "多元工具怪：土龍軸、旋轉洛托姆確保運作順暢",
     ],
     favorableSlugs: ["darkrai", "starmie-froslass", "wailord"],
-    unfavorableSlugs: ["malamar", "mega-metagross", "rayquaza"],
+    unfavorableSlugs: ["malamar", "rayquaza"],
   },
   {
     slug: "rocket-mewtwo",
@@ -640,6 +640,20 @@ export const deckGuides: DeckGuide[] = [
     favorableSlugs: ["garchomp", "lucario", "fossil-box"],
     unfavorableSlugs: ["zoroark", "dark-box", "honchkrow"],
   },
+  {
+    slug: "zamazenta-trevenant",
+    archetype: "封鎖組合型",
+    summary:
+      "朽木妖特性【森林的詛咒】在戰鬥場時對手無法使用手牌中的物品卡，封鎖依賴物品卡運作的牌組；蒼響招式【強力衝撞】使攻擊自己的對手寶可夢身上放置等量傷害指示物，降低對手進攻意願。",
+    winConditions: [
+      "朽木妖特性【森林的詛咒】封鎖對手物品卡，拖延對手展開節奏",
+      "蒼響招式【強力衝撞】反彈傷害指示物，使對手不敢貿然進攻",
+      "牌組本身不依賴大量物品卡，物品卡封鎖不影響自身運作",
+      "投入謝米保護備戰區、莉莉艾的皮皮EX針對龍系牌組",
+    ],
+    favorableSlugs: ["zoroark", "dark-box"],
+    unfavorableSlugs: ["raging-bolt", "fossil-box"],
+  },
   // 一般系
   {
     slug: "cinccino",
@@ -653,7 +667,7 @@ export const deckGuides: DeckGuide[] = [
       "能量回收器、能量轉移確保鋼能量持續循環",
       "多元工具怪：喵喵EX、超級袋獸EX確保運作順暢",
     ],
-    favorableSlugs: ["mega-metagross", "archaludon"],
+    favorableSlugs: ["archaludon"],
     unfavorableSlugs: ["lopunny", "zoroark"],
   },
   {
@@ -668,7 +682,7 @@ export const deckGuides: DeckGuide[] = [
       "多元工具怪：土龍軸、旋轉洛托姆、火焰鳥確保運作順暢",
     ],
     favorableSlugs: ["cinccino", "mega-diancie"],
-    unfavorableSlugs: ["mega-metagross", "dragon-diglett"],
+    unfavorableSlugs: ["dragon-diglett"],
   },
   {
     slug: "mega-kangaskhan",
@@ -683,7 +697,7 @@ export const deckGuides: DeckGuide[] = [
       "超大冰淇淋、超級傷藥回復血量延長續航",
     ],
     favorableSlugs: ["aegislash", "archaludon"],
-    unfavorableSlugs: ["mega-metagross", "dragon-diglett"],
+    unfavorableSlugs: ["dragon-diglett"],
   },
   {
     slug: "rayquaza",
@@ -713,7 +727,7 @@ export const deckGuides: DeckGuide[] = [
       "多元工具怪：土龍軸、旋轉洛托姆、謝米確保運作順暢",
     ],
     favorableSlugs: ["fossil-box", "tera-box"],
-    unfavorableSlugs: ["raging-bolt", "mega-metagross"],
+    unfavorableSlugs: ["raging-bolt"],
   },
   {
     slug: "igglybuff",
@@ -757,22 +771,8 @@ export const deckGuides: DeckGuide[] = [
       "能量回收器、超大冰淇淋維持續航力",
       "多元工具怪：吉雉雞EX、蓋諾賽克特EX確保運作順暢",
     ],
-    favorableSlugs: ["mega-metagross", "aegislash"],
-    unfavorableSlugs: ["ceruledge", "zoroark"],
-  },
-  {
-    slug: "mega-metagross",
-    archetype: "無上限打點型",
-    summary:
-      "超級巨金怪EX招式【機槍炮彈】傷害隨自身鋼能量數量增加且沒有上限，配合金屬怪特性快速填入鋼能量，能量堆疊越多傷害越高，適合作為後期收尾的主攻手。",
-    winConditions: [
-      "超級巨金怪EX持續疊加鋼能量，【機槍炮彈】傷害沒有上限",
-      "能量充足後可昏厥大部分二階EX寶可夢",
-      "能量回收器回收鋼能量持續輸出",
-      "多元工具怪：喵喵EX、吉雉雞EX、謝米確保運作順暢",
-    ],
-    favorableSlugs: ["cinccino", "zoroark"],
-    unfavorableSlugs: ["ceruledge", "lucario"],
+    favorableSlugs: ["aegislash"],
+    unfavorableSlugs: ["zoroark"],
   },
   {
     slug: "aegislash",
@@ -789,35 +789,22 @@ export const deckGuides: DeckGuide[] = [
     favorableSlugs: ["archaludon", "fossil-box"],
     unfavorableSlugs: ["zoroark", "honchkrow"],
   },
-  {
-    slug: "zamazenta-trevenant",
-    archetype: "封鎖組合型",
-    summary:
-      "朽木妖特性【森林的詛咒】在戰鬥場時對手無法使用手牌中的物品卡，封鎖依賴物品卡運作的牌組；蒼響招式【強力衝撞】使攻擊自己的對手寶可夢身上放置等量傷害指示物，降低對手進攻意願。",
-    winConditions: [
-      "朽木妖特性【森林的詛咒】封鎖對手物品卡，拖延對手展開節奏",
-      "蒼響招式【強力衝撞】反彈傷害指示物，使對手不敢貿然進攻",
-      "牌組本身不依賴大量物品卡，物品卡封鎖不影響自身運作",
-      "投入謝米保護備戰區、莉莉艾的皮皮EX針對龍系牌組",
-    ],
-    favorableSlugs: ["zoroark", "dark-box"],
-    unfavorableSlugs: ["raging-bolt", "fossil-box"],
-  },
   // 火系
   {
-    slug: "ceruledge",
-    archetype: "棄牌堆爆發型",
+    slug: "charizard",
+    archetype: "能量爆發型",
     summary:
-      "蒼炎刃鬼EX招式【深淵之炎】只需1個能量，傷害隨自己棄牌區能量數量增加，配合太陽岩、月石與戰鬥鑼快速累積棄牌區能量，湊齊火、超、鋼能量後可使出【紫晶暴怒】直接造成280傷害。",
+      "超級噴火龍XEX招式【烈獄狂火X】只需2個火能量，丟棄自己場上寶可夢身上任意數量的火能量卡，造成其張數×90點傷害；超級噴火龍YEX招式【炎獄狂爆Y】丟棄3個能量，對手的1隻寶可夢受到280點傷害，可直接狙擊備戰區。配合花舞鳥EX特性【激動渦輪】從手牌不限次數附加基本火能量，快速堆滿能量。",
     winConditions: [
-      "蒼炎刃鬼EX招式【深淵之炎】棄牌區每張能量增加20傷害，後期可造成300以上傷害",
-      "太陽岩、月石配合戰鬥鑼快速將能量累積至棄牌區",
-      "只需一階進化與少量能量即可攻擊，可快速建立節奏",
-      "【紫晶暴怒】280傷害作為關鍵時刻的收尾手段",
-      "多元工具怪：喵喵EX、吉雉雞EX確保運作順暢",
+      "場上有火屬性超級進化寶可夢EX時，花舞鳥EX特性【激動渦輪】可不限次數從手牌將基本火能量附於備戰區的火寶可夢",
+      "吹火人從牌庫拿最多7張基本火能量，補足【烈獄狂火X】所需的能量",
+      "【烈獄狂火X】丟棄4張火能量即可造成360傷害，昏厥高HP的超級進化EX",
+      "【炎獄狂爆Y】280傷害可打備戰區且不計弱點・抵抗力，狙擊對手關鍵寶可夢",
+      "燃料火能量被自己招式的效果丟棄後會放回手牌，減輕能量消耗",
+      "神奇糖果、超級信號讓小火龍快速進化成超級噴火龍EX",
     ],
-    favorableSlugs: ["dragon-diglett", "archaludon"],
-    unfavorableSlugs: ["wailord", "abomasnow"],
+    favorableSlugs: [],
+    unfavorableSlugs: [],
   },
 ];
 
