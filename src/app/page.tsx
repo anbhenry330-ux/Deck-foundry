@@ -275,10 +275,10 @@ export default async function Home() {
               了解更多
               <ArrowRight className="h-4 w-4 shrink-0 self-center" strokeWidth={2} />
             </Link>
-            <div className="mt-6 grid grid-cols-3 gap-3">
+            <div className="mt-6 grid grid-cols-3 gap-2 sm:gap-3">
               <CountUpStat
                 icon={<ShoppingBag className="h-5 w-5 text-[#3C382F]/60" strokeWidth={1.75} />}
-                value={200}
+                value={600}
                 label="售出牌組"
               />
               <CountUpStat
@@ -288,7 +288,7 @@ export default async function Home() {
               />
               <CountUpStat
                 icon={<Layers className="h-5 w-5 text-[#3C382F]/60" strokeWidth={1.75} />}
-                value={10000}
+                value={100000}
                 label="收購牌料"
               />
             </div>
