@@ -23,7 +23,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { classifyDeck } from "./deck-classifier.mjs";
+import { CLASSIFIER_VERSION, classifyDeck } from "./deck-classifier.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const STATIC_FILE = path.join(ROOT, "src/data/tournament-results.ts");
@@ -123,8 +123,6 @@ const LIMITLESS_ARCHETYPES = {
   "Mega Lucario": "lucario",
   "Mega Absol Box": "dark-box",
   "Mega Excadrill": "dragon-diglett",
-  Metagross: "mega-metagross",
-  "Steven's Metagross": "mega-metagross",
   "N's Zoroark": "zoroark",
   "Okidogi Barbaracle": "gou-zan-gou",
   "Raging Bolt Ogerpon": "raging-bolt",
@@ -140,7 +138,10 @@ const LIMITLESS_ARCHETYPES = {
   "Grimmsnarl Froslass": "grimmsnarl",
   "Marnie's Grimmsnarl": "grimmsnarl",
   Archaludon: "archaludon",
-  Ceruledge: "ceruledge",
+  "Mega Charizard X": "charizard",
+  "Mega Charizard Y": "charizard",
+  "Mega Charizard": "charizard",
+  Charizard: "charizard",
   "Mega Dragonite": "dragonite",
   "Mega Zygarde": "zygarde",
   "Mega Manectric": "mega-manectric",
@@ -357,6 +358,12 @@ async function tweetPlayer(sourceUrl) {
 }
 
 async function syncPtcgtw(staticText, synced, state) {
+  // 分類規則更新過：清掉略過清單，從頭重新檢查一次
+  const rescan = state.classifierVersion !== CLASSIFIER_VERSION;
+  if (rescan) {
+    console.log(`  分類規則版本 ${state.classifierVersion ?? 1} → ${CLASSIFIER_VERSION}，重新檢查略過的卡表`);
+    state.skippedCodes = {};
+  }
   const known = new Set([
     ...[...staticText.matchAll(/ptcgtw\.shop\/\?s=([A-Z0-9]+)/g)].map((m) => m[1]),
     ...synced.map((r) => r.decklistUrl?.match(/\?s=([A-Z0-9]+)/)?.[1]).filter(Boolean),
@@ -367,7 +374,7 @@ async function syncPtcgtw(staticText, synced, state) {
     .map((r) => r.date)
     .sort()
     .pop();
-  const stopDate = newest && daysBefore(newest, PTCGTW_LOOKBACK_DAYS) > PTCGTW_CUTOFF ? daysBefore(newest, PTCGTW_LOOKBACK_DAYS) : PTCGTW_CUTOFF;
+  const stopDate = !rescan && newest && daysBefore(newest, PTCGTW_LOOKBACK_DAYS) > PTCGTW_CUTOFF ? daysBefore(newest, PTCGTW_LOOKBACK_DAYS) : PTCGTW_CUTOFF;
   console.log(`  奶爸工作室：抓到 ${stopDate} 為止`);
 
   const candidates = [];
@@ -424,6 +431,7 @@ async function syncPtcgtw(staticText, synced, state) {
     added++;
   });
   console.log(`  奶爸工作室：候選 ${candidates.length}，新增 ${added}，略過 ${skipped}，失敗待重試 ${failed}`);
+  state.classifierVersion = CLASSIFIER_VERSION;
   return added;
 }
 
@@ -433,6 +441,7 @@ async function main() {
   const staticText = fs.readFileSync(STATIC_FILE, "utf8");
   const synced = readJson(OUT_FILE, []);
   const state = { skippedCodes: {}, listSlugs: {}, ...readJson(STATE_FILE, {}) };
+  if (state.classifierVersion === undefined) state.classifierVersion = 1;
 
   console.log("同步 Limitless…");
   let limitless = 0;
@@ -463,7 +472,15 @@ async function main() {
   fs.writeFileSync(OUT_FILE, JSON.stringify(synced, null, 2) + "\n");
   fs.writeFileSync(
     STATE_FILE,
-    JSON.stringify({ skippedCodes: Object.fromEntries(Object.entries(state.skippedCodes).sort()), listSlugs: state.listSlugs }, null, 1) + "\n",
+    JSON.stringify(
+      {
+        classifierVersion: state.classifierVersion,
+        skippedCodes: Object.fromEntries(Object.entries(state.skippedCodes).sort()),
+        listSlugs: state.listSlugs,
+      },
+      null,
+      1,
+    ) + "\n",
   );
   console.log(`完成：Limitless 變動 ${limitless}、奶爸新增 ${ptcgtw}，共 ${synced.length} 筆自動同步資料`);
 }

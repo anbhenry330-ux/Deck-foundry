@@ -90,6 +90,7 @@ export const tierList: TierDeck[] = [
   { slug: "alakazam", nameZh: "胡地", type: "超系", image: "/decks/alakazam.png", ptcgtwKeyword: "胡地" },
   { slug: "hua-yin", nameZh: "化隱", type: "超系", image: "/decks/hua-yin.png" },
   { slug: "rocket-mewtwo", nameZh: "火箭隊超夢", type: "超系", image: "/decks/rocket-mewtwo.png", ptcgtwKeyword: "超夢" },
+  { slug: "zamazenta-trevenant", nameZh: "蒼響朽木妖", type: "超系", image: "/decks/zamazenta-trevenant.png" },
   // 一般系
   { slug: "cinccino", nameZh: "奇諾栗鼠", type: "一般系", image: "/decks/cinccino.png" },
   { slug: "lopunny", nameZh: "超級長耳兔", type: "一般系", image: "/decks/lopunny.png" },
@@ -100,11 +101,9 @@ export const tierList: TierDeck[] = [
   // 鋼系
   { slug: "archaludon", nameZh: "鋁鋼橋龍", type: "鋼系", image: "/decks/archaludon.png" },
   { slug: "dragon-diglett", nameZh: "超級龍頭地鼠", type: "鋼系", image: "/decks/dragon-diglett.jpg" },
-  { slug: "mega-metagross", nameZh: "超級巨金怪", type: "鋼系", image: "/decks/mega-metagross.png" },
   { slug: "aegislash", nameZh: "雙劍鞘", type: "鋼系", image: "/decks/aegislash.png" },
-  { slug: "zamazenta-trevenant", nameZh: "蒼響朽木妖", type: "鋼系", image: "/decks/zamazenta-trevenant.png" },
   // 火系
-  { slug: "ceruledge", nameZh: "蒼炎刃鬼", type: "火系", image: "/decks/ceruledge.png" },
+  { slug: "charizard", nameZh: "超級噴火龍", type: "火系", image: "/decks/charizard.png", ptcgtwKeyword: "噴火龍" },
 ];
 
 /**
