@@ -18,6 +18,13 @@ body {
   font-family: var(--font-sans), system-ui, sans-serif;
 }
 
+/* 手機版只允許上下捲動：任何超出畫面寬度的元素都裁掉，不產生左右滑動。
+   用 clip 而不是 hidden，才不會讓 position: sticky 的導覽列失效。 */
+html,
+body {
+  overflow-x: clip;
+}
+
 .font-serif {
   font-family: var(--font-serif), serif;
 }

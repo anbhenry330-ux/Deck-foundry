@@ -95,7 +95,7 @@ export function Footer() {
                       奶爸工作室
                     </a>
                   </li>
-                  <li className="whitespace-nowrap">
+                  <li className="md:whitespace-nowrap">
                     YouTube 頻道：A先生、建誌Akashi、聽阿順亂講、Troll and Draw
                   </li>
                 </ul>
