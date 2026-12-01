@@ -35,9 +35,9 @@ export function CountUpStat({
   }, [isInView, value]);
 
   return (
-    <div className="flex flex-col items-center gap-2 rounded-xl border border-[#D9CEB4] bg-[#FBF8F1] p-3 text-center sm:p-4">
+    <div className="flex flex-col items-center gap-2 rounded-xl border border-[#D9CEB4] bg-[#FBF8F1] px-1.5 py-3 text-center sm:p-4">
       {icon}
-      <p ref={ref} className="inline-flex items-center justify-center gap-0.5 font-serif text-lg font-bold text-[#3C382F] sm:text-xl">
+      <p ref={ref} className="inline-flex items-center justify-center gap-0.5 whitespace-nowrap font-serif text-[13px] font-bold min-[360px]:text-[15px] text-[#3C382F] sm:text-xl">
         {count.toLocaleString()}
         <ArrowUp className="h-4 w-4 shrink-0" strokeWidth={2.5} />
       </p>
