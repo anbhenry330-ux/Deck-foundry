@@ -1,3 +1,5 @@
+import syncedResults from "./synced-results.json";
+
 export interface TournamentResult {
   /** 對應 tier-list.ts 裡的 deck slug；官方尚未公開卡表、無法確認牌組時留 null。 */
   deckSlug: string | null;
@@ -20,7 +22,10 @@ export interface TournamentResult {
 // 妙蛙花等），已依核心寶可夢歸類到對應的現行牌組。
 // 之後新增資料時，照同樣的欄位格式加進陣列即可，頁面會自動依日期新→舊、
 // 同日期依名次排序。
-export const tournamentResults: TournamentResult[] = [
+//
+// 2026-09-20 之後的新賽事由 scripts/sync-results.mjs 自動同步（Limitless +
+// 奶爸工作室），寫在 synced-results.json，於檔案下方合併；不要手動編輯那個 JSON。
+const manualResults: TournamentResult[] = [
   {
     deckSlug: "ghost-dragapult",
     date: "2026-06-10",
@@ -28203,6 +28208,11 @@ export const tournamentResults: TournamentResult[] = [
     standingsUrl: "https://www.pokemon-card.com/deck/confirm.html/deckID/XR2yyy-A0AMGh-MpRMpX",
     decklistUrl: "https://ptcgtw.shop/?s=WX10030",
   },
+];
+
+export const tournamentResults: TournamentResult[] = [
+  ...manualResults,
+  ...(syncedResults as TournamentResult[]),
 ];
 
 export function sortedResults(results: TournamentResult[] = tournamentResults) {
