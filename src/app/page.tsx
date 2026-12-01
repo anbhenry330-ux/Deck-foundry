@@ -440,7 +440,9 @@ export default async function Home() {
             <p className="max-w-md text-base leading-relaxed text-[#3C382F]/75">
               想要的牌組還沒上架？
               <br />
-              加 LINE 或私訊 FB 粉專，構築所幫你優先預留。
+              加 LINE 或私訊 FB 粉專，
+              <br className="sm:hidden" />
+              <span className="whitespace-nowrap">構築所幫你優先預留。</span>
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <a
