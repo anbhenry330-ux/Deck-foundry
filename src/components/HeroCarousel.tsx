@@ -40,7 +40,7 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
         {slides.map((slide, i) => (
           <div
             key={slide.image}
-            className={`absolute inset-0 transition-opacity duration-700 ease-out ${
+            className={`absolute inset-0 transition-opacity duration-300 ease-out ${
               i === index ? "opacity-100" : "pointer-events-none opacity-0"
             }`}
             aria-hidden={i !== index}

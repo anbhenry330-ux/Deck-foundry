@@ -27,14 +27,14 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                 {item.q}
               </span>
               <ChevronDown
-                className={`h-5 w-5 shrink-0 text-[#3C382F]/45 transition-transform duration-300 ${
+                className={`h-5 w-5 shrink-0 text-[#3C382F]/45 transition-transform duration-150 ${
                   isOpen ? "rotate-180" : ""
                 }`}
                 strokeWidth={1.75}
               />
             </button>
             <div
-              className="grid transition-[grid-template-rows] duration-300 ease-out"
+              className="grid transition-[grid-template-rows] duration-150 ease-out"
               style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
             >
               <div className="overflow-hidden">

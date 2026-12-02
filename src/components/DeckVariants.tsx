@@ -27,7 +27,7 @@ export function DeckVariants({ variants }: { variants: DeckVariant[] }) {
               role="tab"
               aria-selected={i === active}
               onClick={() => setActive(i)}
-              className={`rounded-full border px-3.5 py-1.5 text-sm transition-colors ${
+              className={`rounded-full border px-3.5 py-1.5 text-sm ${
                 i === active
                   ? "border-[#3C382F] bg-[#3C382F] text-[#FBF8F1]"
                   : "border-[#D9CEB4] bg-[#FBF8F1] text-[#3C382F]/80 hover:border-[#3C382F]/40"

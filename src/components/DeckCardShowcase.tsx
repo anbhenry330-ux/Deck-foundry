@@ -65,6 +65,16 @@ export function DeckCardShowcase({ cardGroups }: { cardGroups: DeckCardGroup[] }
             className="relative max-h-[92vh] w-full max-w-md sm:max-w-lg"
             onClick={(e) => e.stopPropagation()}
           >
+            {/* 先顯示列表已載入的小圖，大圖下載完再蓋上去，點擊後立即有畫面。
+                sizes 要與 CardTile 相同才會命中快取 */}
+            <Image
+              src={cardImageUrl(zoomed, "MD")}
+              alt=""
+              fill
+              sizes="(max-width: 640px) 33vw, (max-width: 1024px) 16vw, 120px"
+              className="rounded-lg object-contain"
+              loading="eager"
+            />
             <Image
               src={cardImageUrl(zoomed, "LG")}
               alt={zoomed.nameEn}
@@ -72,7 +82,7 @@ export function DeckCardShowcase({ cardGroups }: { cardGroups: DeckCardGroup[] }
               height={1212}
               quality={90}
               sizes="(max-width: 640px) 92vw, 512px"
-              className="h-auto w-full rounded-lg object-contain shadow-2xl"
+              className="relative h-auto w-full rounded-lg object-contain shadow-2xl"
               priority
             />
           </div>

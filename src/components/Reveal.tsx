@@ -24,7 +24,7 @@ export function Reveal({
     return <div className={className}>{children}</div>;
   }
 
-  const transition = { duration: 0.7, delay: delay / 1000, ease: EASE };
+  const transition = { duration: 0.35, delay: delay / 1000, ease: EASE };
   const hidden = { opacity: 0, y: 18 };
   const shown = { opacity: 1, y: 0 };
 
