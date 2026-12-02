@@ -1,5 +1,71 @@
 [
   {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/ADVANTAGE_GIFU/status/2127664455962308695",
+    "decklistUrl": "https://ptcgtw.shop/?s=LS73320"
+  },
+  {
+    "deckSlug": "cryogonal",
+    "date": "2026-12-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "わたべ",
+    "placement": null,
+    "standingsUrl": "https://x.com/BOOKOFF_JP2008/status/2127660452343885916",
+    "decklistUrl": "https://ptcgtw.shop/?s=MA86355"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "は【dic.k",
+    "placement": null,
+    "standingsUrl": "https://x.com/fc_sendaieki/status/2127716335488815268",
+    "decklistUrl": "https://ptcgtw.shop/?s=VL29533"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "を手にしたたかしはら",
+    "placement": null,
+    "standingsUrl": "https://x.com/gekiryuhai/status/2127445394129047605",
+    "decklistUrl": "https://ptcgtw.shop/?s=MP44287"
+  },
+  {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "は…「リグポチ",
+    "placement": null,
+    "standingsUrl": "https://x.com/Mythorogia_TCG/status/2127696855408722269",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZP25991"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "は「とまつ",
+    "placement": null,
+    "standingsUrl": "https://x.com/sanyodoTCG_chir/status/2127718796282806389",
+    "decklistUrl": "https://ptcgtw.shop/?s=NQ93192"
+  },
+  {
     "deckSlug": "festival-dance",
     "date": "2026-11-30",
     "tournamentNameZh": "ジムバトル",
