@@ -1,5 +1,27 @@
 [
   {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-04",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/saihatoy/status/2128490139194454505",
+    "decklistUrl": "https://ptcgtw.shop/?s=GR89593"
+  },
+  {
+    "deckSlug": "mega-metagross",
+    "date": "2026-12-04",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "とーあ",
+    "placement": null,
+    "standingsUrl": "https://x.com/TTC_fuchu/status/2128395167669641345",
+    "decklistUrl": "https://ptcgtw.shop/?s=BV36974"
+  },
+  {
     "deckSlug": "lucario",
     "date": "2026-12-03",
     "tournamentNameZh": "ジムバトル",
