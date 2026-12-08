@@ -50,7 +50,7 @@ export function DeckCardShowcase({ cardGroups }: { cardGroups: DeckCardGroup[] }
 
       {zoomed && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-4"
           onClick={() => setZoomed(null)}
         >
           <button
@@ -62,7 +62,9 @@ export function DeckCardShowcase({ cardGroups }: { cardGroups: DeckCardGroup[] }
             <X className="h-8 w-8" strokeWidth={1.5} />
           </button>
           <div
-            className="relative max-h-[92vh] w-full max-w-md sm:max-w-lg"
+            className="relative w-full"
+            // 依視窗高度限制寬度（卡圖比例 868:1212），整張卡永遠完整置中、不被裁切
+            style={{ maxWidth: "min(100%, 32rem, calc((100dvh - 2rem) * 868 / 1212))" }}
             onClick={(e) => e.stopPropagation()}
           >
             {/* 先顯示列表已載入的小圖，大圖下載完再蓋上去，點擊後立即有畫面。
