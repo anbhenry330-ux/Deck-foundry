@@ -38,15 +38,14 @@ export function DecklistViewer({
   return (
     <>
       <div className="relative overflow-hidden rounded-md border border-[#D9CEB4] bg-[#D9CEB4]/10">
-        {/* 賣貨便圖床會擋掉 Vercel 最佳化代理的請求（401/403），需繞過最佳化直接讀取 */}
         <Image
           src={src}
           alt={alt}
           width={width}
           height={height}
-          sizes="(max-width: 768px) 100vw, 50vw"
+          sizes="(max-width: 1152px) 100vw, 1104px"
+          quality={90}
           className="h-auto w-full"
-          unoptimized
           priority
         />
 
@@ -85,13 +84,13 @@ export function DecklistViewer({
             aria-modal="true"
             aria-label={`${alt}｜完整卡表`}
             onClick={() => setOpen(false)}
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 p-4 sm:p-8"
+            className="fixed inset-0 z-[100] flex items-center overflow-x-auto bg-black/85 p-4 sm:justify-center sm:overflow-hidden sm:p-8"
           >
             <button
               type="button"
               onClick={() => setOpen(false)}
               aria-label="關閉"
-              className="absolute right-4 top-4 inline-flex items-center justify-center rounded-full bg-white/10 p-2 text-white transition-colors hover:bg-white/20"
+              className="fixed right-4 top-4 z-10 inline-flex items-center justify-center rounded-full bg-white/10 p-2 text-white transition-colors hover:bg-white/20"
             >
               <X className="h-5 w-5" strokeWidth={1.75} />
             </button>
@@ -104,7 +103,7 @@ export function DecklistViewer({
               src={src}
               alt={alt}
               onClick={(e) => e.stopPropagation()}
-              className="max-h-full max-w-full cursor-zoom-out rounded-md object-contain"
+              className="w-[250vw] max-w-none shrink-0 cursor-zoom-out rounded-md object-contain sm:max-h-full sm:w-auto sm:max-w-full"
             />
           </motion.div>
         )}

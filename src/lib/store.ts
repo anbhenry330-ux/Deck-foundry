@@ -48,6 +48,7 @@ export interface Product {
 
 const STORE_URL = "https://myship.7-11.com.tw/general/detail/GM2604248168251";
 const IMAGE_BASE = "https://myship.7-11.com.tw/i/cgdm/GM2604248168251/";
+export const PRODUCT_IMAGE_BASE = IMAGE_BASE;
 
 /** 資料重新驗證間隔（秒）。賣貨便更新商品後，最慢這麼多秒網站就會同步。 */
 const REVALIDATE_SECONDS = 300;
@@ -308,7 +309,8 @@ async function fetchProducts(): Promise<Product[]> {
         category: inferCategory(item.name),
         price: item.price,
         lot,
-        image: imageUrl,
+        // 透過本站 /product-image 代理讀取，訪客不會直接連到賣貨便圖床
+        image: `/product-image/${encodeURIComponent(item.imageFilename)}`,
         imageWidth: width,
         imageHeight: height,
         inStock: item.inStock,

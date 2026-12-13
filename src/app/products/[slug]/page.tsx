@@ -48,14 +48,14 @@ export async function generateMetadata({
       title,
       description,
       images: [
-        { url: product.image, width: product.imageWidth, height: product.imageHeight },
+        { url: `${SITE_URL}${product.image}`, width: product.imageWidth, height: product.imageHeight },
       ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [product.image],
+      images: [`${SITE_URL}${product.image}`],
     },
   };
 }
@@ -74,7 +74,7 @@ export default async function ProductDetailPage({
     "@type": "Product",
     name: product.name,
     description: product.description,
-    image: product.image,
+    image: `${SITE_URL}${product.image}`,
     category: "Arts & Entertainment > Hobbies & Creative Arts > Collectibles > Collectible Trading Cards",
     brand: {
       "@type": "Brand",
@@ -181,7 +181,8 @@ export default async function ProductDetailPage({
       </nav>
 
       <div className="grid grid-cols-1 gap-10 md:grid-cols-2">
-        <div>
+        {/* 卡表圖為整副牌的橫式列表，佔滿整行寬度才看得清楚卡名與張數 */}
+        <div className="md:col-span-2">
           <DecklistViewer
             src={product.image}
             alt={`${product.name}｜完整卡表`}
@@ -192,7 +193,7 @@ export default async function ProductDetailPage({
           />
         </div>
 
-        <div>
+        <div className="md:col-span-2 md:max-w-3xl">
           <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#3C382F]/50">
             {product.category} · LOT {product.lot}
           </span>
