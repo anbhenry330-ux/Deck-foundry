@@ -3146,6 +3146,7 @@ export const deckCardLists: Record<string, DeckCardGroup[]> = {
         { qty: 1, nameEn: "月月熊 赫月 ex", twId: 17096 },
         { qty: 1, nameEn: "拉帝亞斯ex", twId: 19333 },
         { qty: 1, nameEn: "吉雉雞ex", twId: 19314 },
+        { qty: 1, nameEn: "烈箭鷹ex", twId: 19612 },
       ],
     },
     {
