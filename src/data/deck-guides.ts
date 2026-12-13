@@ -33,7 +33,7 @@ export const deckGuides: DeckGuide[] = [
       "鎖鏈糬配合桃歹郎EX讓寶可夢增加傷害",
       "多元工具怪：貓頭夜鷹、土龍軸、喵喵EX、吉雉雞EX確保運作順暢",
     ],
-    favorableSlugs: ["decidueye", "cryogonal", "grimmsnarl", "archaludon", "aegislash"],
+    favorableSlugs: ["decidueye", "cryogonal", "grimmsnarl", "aegislash"],
     unfavorableSlugs: ["mega-diancie", "slowking", "alakazam", "hua-yin", "zamazenta-trevenant", "garchomp", "lucario", "tera-box", "clefairy-grass-box", "crustle", "dragon-diglett"],
   },
   {
@@ -48,7 +48,7 @@ export const deckGuides: DeckGuide[] = [
       "險惡廢墟配合願增猿特性轉傷加上多龍巴魯托EX招式快速拿取獎賞卡",
       "多元工具怪：土龍軸、喵喵EX、吉雉雞EX確保運作順暢",
     ],
-    favorableSlugs: ["rayquaza", "mega-kangaskhan"],
+    favorableSlugs: ["rayquaza"],
     unfavorableSlugs: ["garchomp", "lucario"],
   },
   {
@@ -134,7 +134,7 @@ export const deckGuides: DeckGuide[] = [
       "超級雷電獸【閃光射線】和雷電獸【閃光屏蔽】可封鎖對方攻擊",
       "多元工具怪：喵喵EX、吉雉雞EX、袋獸EX確保運作順暢",
     ],
-    favorableSlugs: ["cinccino", "mega-kangaskhan"],
+    favorableSlugs: ["cinccino"],
     unfavorableSlugs: ["garchomp", "lucario"],
   },
   {
@@ -328,7 +328,7 @@ export const deckGuides: DeckGuide[] = [
       "小光配合活力森林可一回合養成大針鋒、奧利瓦進化鏈",
       "大量抽濾：喵喵EX、吉雉雞EX、土龍軸、時拉比確保運作順暢",
     ],
-    favorableSlugs: ["mega-kangaskhan", "wailord"],
+    favorableSlugs: ["wailord"],
     unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
@@ -344,7 +344,7 @@ export const deckGuides: DeckGuide[] = [
       "大空洞配合古劍豹可使備戰區受傷寶可夢和工具怪丟棄至棄牌區，避免被昏厥",
       "多元工具怪：貓頭夜鷹軸、袋獸EX、喵喵EX確保抽濾順暢",
     ],
-    favorableSlugs: ["archaludon", "garchomp"],
+    favorableSlugs: ["garchomp"],
     unfavorableSlugs: ["fossil-box", "cinccino"],
   },
   {
@@ -376,7 +376,7 @@ export const deckGuides: DeckGuide[] = [
       "增強草能量配合滿充可避免具甲武者EX一回合被對手昏厥",
       "大量抽濾：喵喵EX、吉雉雞EX、土龍軸確保運作順暢",
     ],
-    favorableSlugs: ["archaludon", "aegislash"],
+    favorableSlugs: ["aegislash"],
     unfavorableSlugs: ["blaziken-dragapult"],
   },
   {
@@ -407,7 +407,7 @@ export const deckGuides: DeckGuide[] = [
       "火箭隊接收器配合拉姆達抓取貴重手推車可在後攻第一回合完成鋪場",
     ],
     favorableSlugs: ["fossil-box", "zoroark"],
-    unfavorableSlugs: ["archaludon"],
+    unfavorableSlugs: [],
   },
   {
     slug: "cryogonal",
@@ -422,7 +422,7 @@ export const deckGuides: DeckGuide[] = [
       "火箭隊接收器配合拉姆達抓取貴重手推車可在後攻第一回合完成鋪場",
     ],
     favorableSlugs: ["dragonite", "fossil-box"],
-    unfavorableSlugs: ["archaludon"],
+    unfavorableSlugs: [],
   },
   {
     slug: "relicanth",
@@ -682,7 +682,7 @@ export const deckGuides: DeckGuide[] = [
       "可投入超級大嘴娃EX以在後期使用【貪心】招式拿取最後的獎賞卡",
       "投入能量回收器及擔架以回收棄牌區鋼能量",
     ],
-    favorableSlugs: ["archaludon"],
+    favorableSlugs: [],
     unfavorableSlugs: ["lopunny", "zoroark"],
   },
   {
@@ -697,21 +697,6 @@ export const deckGuides: DeckGuide[] = [
       "投入滿充及AZ搭配英雄斗篷可使超級進化寶可夢不容易被對手一回合昏厥",
     ],
     favorableSlugs: ["cinccino", "mega-diancie"],
-    unfavorableSlugs: ["dragon-diglett"],
-  },
-  {
-    slug: "mega-kangaskhan",
-    archetype: "運氣爆發型",
-    summary:
-      "超級袋獸EX特性【跑腿衝刺】在戰鬥場時每回合可抽2張卡，招式【機槍連段】持續擲硬幣，每次正面追加50傷害，配合300高HP與月月熊 赫月EX、皮卡丘EX等多元打手，兼具抽濾與爆發傷害。",
-    winConditions: [
-      "超級袋獸EX特性【跑腿衝刺】每回合抽2張卡維持手牌資源",
-      "招式【機槍連段】正面次數越多傷害越高，有機會昏厥2獎以上寶可夢",
-      "300高HP可撐過對手前期攻擊",
-      "投入月月熊 赫月EX、皮卡丘EX、願增猿等多元打手針對不同牌組",
-      "超大冰淇淋、超級傷藥回復血量延長續航",
-    ],
-    favorableSlugs: ["aegislash", "archaludon"],
     unfavorableSlugs: ["dragon-diglett"],
   },
   {
@@ -760,21 +745,6 @@ export const deckGuides: DeckGuide[] = [
   },
   // 鋼系
   {
-    slug: "archaludon",
-    archetype: "高耐久控場型",
-    summary:
-      "鋁鋼橋龍EX從手牌進化時特性【合金構築】可將棄牌區最多2張基本能量附於場上寶可夢，招式【金屬防衛者】造成220傷害並使自己下回合不受弱點影響，配合300高HP兼具耐久與續航力。",
-    winConditions: [
-      "鋁鋼橋龍EX特性【合金構築】進化時快速完成填能需求",
-      "招式【金屬防衛者】220傷害並使自身下回合不受弱點影響",
-      "300高HP可撐過對手前期攻擊",
-      "投入願增猿、超級大嘴娃EX作為輔助打手",
-      "多元工具怪：喵喵EX、吉雉雞EX確保運作順暢",
-    ],
-    favorableSlugs: ["cinccino", "toucannon"],
-    unfavorableSlugs: ["lucario", "garchomp"],
-  },
-  {
     slug: "dragon-diglett",
     archetype: "高火力主軸型",
     summary:
@@ -799,7 +769,7 @@ export const deckGuides: DeckGuide[] = [
       "投入擔架、聖灰、釣竿Max、水蓮以回收棄牌區雙劍鞘進化鏈",
       "抽濾部分可投入土龍軸、日月石",
     ],
-    favorableSlugs: ["archaludon", "fossil-box"],
+    favorableSlugs: ["fossil-box"],
     unfavorableSlugs: ["zoroark", "honchkrow"],
   },
   // 火系
