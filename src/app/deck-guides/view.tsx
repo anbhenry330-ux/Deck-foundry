@@ -150,7 +150,7 @@ export function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
         </div>
         <div className="border-l-4 border-[#D9CEB4] pl-6">
           <span className="font-mono text-xs uppercase tracking-[0.25em] text-[#3C382F]/50">
-            對戰策略 · {deck.type}牌組 · {guide.archetype}
+            對戰策略 · {deck.type}牌組
           </span>
           <h1 className="mt-2 font-serif text-3xl font-bold text-[#3C382F]">{deck.nameZh}</h1>
           <p className="mt-3 text-base leading-relaxed text-[#3C382F]/80">{guide.summary}</p>
