@@ -28,7 +28,7 @@ export interface Product {
   price: number;
   /** 內部批次編號，純粹是品牌視覺用的「批次章」，不代表任何戰績數據 */
   lot: string;
-  /** 直接指向賣貨便賣場的商品照片網址 */
+  /** 本站 /product-image 代理網址（實際圖檔在賣貨便圖床） */
   image: string;
   /** 圖片原始尺寸，用來在商品詳情頁以原始比例完整顯示卡表，不裁切 */
   imageWidth: number;
@@ -50,8 +50,11 @@ const STORE_URL = "https://myship.7-11.com.tw/general/detail/GM2604248168251";
 const IMAGE_BASE = "https://myship.7-11.com.tw/i/cgdm/GM2604248168251/";
 export const PRODUCT_IMAGE_BASE = IMAGE_BASE;
 
-/** 資料重新驗證間隔（秒）。賣貨便更新商品後，最慢這麼多秒網站就會同步。 */
-const REVALIDATE_SECONDS = 300;
+/** 資料重新驗證間隔（秒）。賣貨便更新商品後，最慢這麼多秒網站就會同步。
+ * 要立刻同步可呼叫 /api/refresh-products（見該檔說明）。 */
+export const REVALIDATE_SECONDS = 60;
+/** 標記所有讀取賣貨便資料的 fetch，讓 /api/refresh-products 能一次清掉快取。 */
+export const STORE_CACHE_TAG = "myship-store";
 
 // 商品名稱 -> 網址 slug。新商品若不在這裡，會 fallback 成 product-<編號>，
 // 建議之後手動補一筆更好看的 slug。
@@ -264,7 +267,7 @@ async function fetchImageSize(url: string): Promise<{ width: number; height: num
   try {
     const res = await fetch(url, {
       headers: { Range: `bytes=0-${HEADER_BYTES - 1}` },
-      next: { revalidate: REVALIDATE_SECONDS },
+      next: { revalidate: REVALIDATE_SECONDS, tags: [STORE_CACHE_TAG] },
     });
     if (!res.ok && res.status !== 206) throw new Error(`HTTP ${res.status}`);
     const buf = Buffer.from(await res.arrayBuffer());
@@ -285,7 +288,9 @@ async function fetchImageSize(url: string): Promise<{ width: number; height: num
 }
 
 async function fetchProducts(): Promise<Product[]> {
-  const res = await fetch(STORE_URL, { next: { revalidate: REVALIDATE_SECONDS } });
+  const res = await fetch(STORE_URL, {
+    next: { revalidate: REVALIDATE_SECONDS, tags: [STORE_CACHE_TAG] },
+  });
   if (!res.ok) {
     throw new Error(`抓取賣貨便賣場頁面失敗：HTTP ${res.status}`);
   }
