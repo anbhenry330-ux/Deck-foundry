@@ -3,12 +3,14 @@ import { SITE_URL } from "@/lib/site";
 import { getProducts } from "@/lib/store";
 import { tierList } from "@/data/tier-list";
 import { tournamentResults } from "@/data/tournament-results";
+import { guidedDecks } from "@/data/deck-guides";
 
 const STATIC_ROUTE_PRIORITY: Record<string, number> = {
   "": 1,
   "/products": 0.9,
   "/deck-building": 0.7,
   "/tournament-results": 0.7,
+  "/deck-guides": 0.7,
   "/about": 0.5,
   "/order-guide": 0.5,
 };
@@ -41,5 +43,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }));
 
-  return [...staticRoutes, ...productRoutes, ...tournamentDeckRoutes];
+  const deckGuideRoutes = guidedDecks().map((deck) => ({
+    url: `${SITE_URL}/deck-guides?deck=${encodeURIComponent(deck.slug)}`,
+    lastModified: new Date(),
+    changeFrequency: "weekly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...productRoutes, ...tournamentDeckRoutes, ...deckGuideRoutes];
 }

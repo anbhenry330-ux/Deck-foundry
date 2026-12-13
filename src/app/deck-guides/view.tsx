@@ -1,7 +1,9 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ChevronLeft, Swords } from "lucide-react";
-import { DECK_TYPE_ORDER, tierList } from "@/data/tier-list";
+import { ChevronLeft, ShoppingBag, Swords, TrendingUp } from "lucide-react";
+import { DECK_TYPE_ORDER, matchDeckByProductName, tierList } from "@/data/tier-list";
+import { tournamentResults } from "@/data/tournament-results";
+import { getProducts } from "@/lib/store";
 import { getDeckGuide, guidedDecks } from "@/data/deck-guides";
 import { getDeckCardList } from "@/data/deck-cards";
 import { DeckGlyph } from "@/components/DeckGlyph";
@@ -12,7 +14,12 @@ import { SITE_URL } from "@/lib/site";
 
 const TITLE = "牌組攻略";
 const DESCRIPTION =
-  "PTCG 環境牌組攻略，解析各牌組的核心打法與致勝關鍵，幫助訓練家擬定對戰策略。";
+  "PTCG 寶可夢卡牌環境牌組攻略，依龍系、雷系、鬥系、草系、水系、惡系、超系、一般系、鋼系、火系分類，解析各牌組核心打法、致勝關鍵、可投入卡牌與構築軸向。";
+
+/** 牌組名稱加上「牌組」，例如「超級快龍」→「超級快龍牌組」；已含「牌組/BOX」者不重複加。 */
+function deckLabel(nameZh: string) {
+  return /牌組$|BOX$/i.test(nameZh) ? nameZh : `${nameZh}牌組`;
+}
 
 export function buildMetadata({ deck: deckSlug }: { deck?: string }): Metadata {
   const deck = deckSlug ? tierList.find((d) => d.slug === deckSlug) : undefined;
@@ -22,7 +29,15 @@ export function buildMetadata({ deck: deckSlug }: { deck?: string }): Metadata {
     return {
       title: TITLE,
       description: DESCRIPTION,
-      keywords: ["PTCG牌組攻略", "對戰策略", "環境牌組打法", "寶可夢對戰攻略"],
+      keywords: [
+        "PTCG牌組攻略",
+        "寶可夢卡牌牌組攻略",
+        "PTCG環境牌組",
+        "PTCG上位牌組",
+        "環境牌組打法",
+        "寶可夢對戰攻略",
+        "對戰策略",
+      ],
       alternates: { canonical: `${SITE_URL}/deck-guides` },
       openGraph: {
         title: `${TITLE}｜構築所 Deck Foundry`,
@@ -39,14 +54,26 @@ export function buildMetadata({ deck: deckSlug }: { deck?: string }): Metadata {
     };
   }
 
-  const deckTitle = `${deck.nameZh}攻略｜對戰策略與致勝關鍵`;
-  const deckDescription = `${deck.nameZh}屬於 PTCG ${deck.type}${guide.archetype}牌組。${guide.summary}`;
+  const label = deckLabel(deck.nameZh);
+  const deckTitle = `${label}攻略｜PTCG ${deck.type}牌組打法與致勝關鍵`;
+  const deckDescription = `${label}攻略：${deck.nameZh}屬於 PTCG ${deck.type}牌組。${guide.summary}`;
   const canonicalUrl = `${SITE_URL}/deck-guides?deck=${encodeURIComponent(deck.slug)}`;
 
   return {
     title: deckTitle,
     description: deckDescription,
-    keywords: [deck.nameZh, `PTCG ${deck.nameZh}攻略`, "PTCG對戰策略", "牌組攻略"],
+    keywords: [
+      deck.nameZh,
+      label,
+      `${label}攻略`,
+      `PTCG ${deck.nameZh}`,
+      `PTCG ${label}`,
+      `${deck.nameZh}構築`,
+      `${deck.nameZh}卡表`,
+      `PTCG ${deck.type}牌組`,
+      "PTCG牌組攻略",
+      "寶可夢卡牌",
+    ],
     alternates: { canonical: canonicalUrl },
     openGraph: {
       title: `${deckTitle}｜構築所 Deck Foundry`,
@@ -63,7 +90,7 @@ export function buildMetadata({ deck: deckSlug }: { deck?: string }): Metadata {
   };
 }
 
-export function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
+export async function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
   const deck = deckSlug ? tierList.find((d) => d.slug === deckSlug) : undefined;
   const guide = deckSlug ? getDeckGuide(deckSlug) : undefined;
   const cardGroups = deck ? getDeckCardList(deck.slug) : undefined;
@@ -79,7 +106,7 @@ export function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
           </span>
           <h1 className="mt-2 font-serif text-3xl font-bold text-[#3C382F]">牌組攻略</h1>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#3C382F]/80">
-            點擊牌組查看核心打法與致勝關鍵，攻略持續收錄中。
+            PTCG 寶可夢卡牌環境牌組攻略，依屬性分類收錄各上位牌組的核心打法、致勝關鍵、可投入卡牌與構築軸向。點擊牌組查看完整攻略，內容持續更新中。
           </p>
         </div>
 
@@ -116,18 +143,38 @@ export function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
     );
   }
 
+  const label = deckLabel(deck.nameZh);
+  const pageUrl = `${SITE_URL}/deck-guides?deck=${encodeURIComponent(deck.slug)}`;
+  const hasResults = tournamentResults.some((r) => r.deckSlug === deck.slug);
+  const products = await getProducts();
+  const matchedProduct = products.find((p) => matchDeckByProductName(p.name)?.slug === deck.slug);
+  // 同屬性的其他攻略，互相連結讓搜尋引擎能沿著內部連結找到每一頁
+  const sameTypeDecks = guidedDecks().filter((d) => d.type === deck.type && d.slug !== deck.slug);
+
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "牌組攻略", item: `${SITE_URL}/deck-guides` },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: deck.nameZh,
-        item: `${SITE_URL}/deck-guides?deck=${encodeURIComponent(deck.slug)}`,
-      },
+      { "@type": "ListItem", position: 2, name: `${deck.type}牌組`, item: `${SITE_URL}/deck-guides` },
+      { "@type": "ListItem", position: 3, name: label, item: pageUrl },
     ],
+  };
+
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: `${label}攻略`,
+    description: guide.summary,
+    inLanguage: "zh-TW",
+    url: pageUrl,
+    mainEntityOfPage: pageUrl,
+    image: `${SITE_URL}${deck.image}`,
+    articleSection: `PTCG ${deck.type}牌組`,
+    keywords: [label, `${label}攻略`, `PTCG ${deck.type}牌組`, "PTCG牌組攻略"].join(", "),
+    about: { "@type": "Thing", name: `${deck.nameZh}（寶可夢集換式卡牌遊戲牌組）` },
+    author: { "@type": "Organization", name: "構築所 Deck Foundry", url: SITE_URL },
+    publisher: { "@type": "Organization", name: "構築所 Deck Foundry", url: SITE_URL },
   };
 
   return (
@@ -135,6 +182,10 @@ export function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
       <Link
         href="/deck-guides"
@@ -154,12 +205,30 @@ export function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
           </span>
           <h1 className="mt-2 font-serif text-3xl font-bold text-[#3C382F]">{deck.nameZh}</h1>
           <p className="mt-3 text-base leading-relaxed text-[#3C382F]/80">{guide.summary}</p>
-          <Link
-            href={`/tournament-results?deck=${encodeURIComponent(deck.slug)}`}
-            className="mt-3 inline-block text-sm font-medium text-[#3C382F]/70 underline decoration-[#D9CEB4] decoration-2 underline-offset-4 hover:text-[#3C382F]"
-          >
-            查看該牌組上位戰績與卡表 →
-          </Link>
+          {hasResults && (
+            <Link
+              href={`/tournament-results?deck=${encodeURIComponent(deck.slug)}`}
+              className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-[#3C382F]/70 underline decoration-[#D9CEB4] decoration-2 underline-offset-4 hover:text-[#3C382F]"
+            >
+              <TrendingUp className="h-4 w-4" strokeWidth={1.5} />
+              查看{label}近期上位戰績與卡表 →
+            </Link>
+          )}
+          {matchedProduct && (
+            <div>
+              <Link
+                href={`/products/${matchedProduct.slug}`}
+                className={`mt-4 inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-semibold transition-opacity ${
+                  matchedProduct.inStock
+                    ? "bg-[#3C382F] text-[#F2ECE0] hover:opacity-90"
+                    : "bg-[#3C382F]/20 text-[#3C382F]/60"
+                }`}
+              >
+                <ShoppingBag className="h-4 w-4" strokeWidth={1.5} />
+                {matchedProduct.inStock ? `${label}實體牌組現貨，前往選購` : `本店有販售${label}（目前已售罄）`}
+              </Link>
+            </div>
+          )}
         </div>
       </div>
 
@@ -189,6 +258,26 @@ export function DeckGuidesView({ deck: deckSlug }: { deck?: string }) {
           以上攻略為牌組打法通則分析，實際對局仍會依起手、對手構築細節而有變化，建議搭配上位卡表的實戰牌譜一併參考。
         </p>
       </div>
+
+      {sameTypeDecks.length > 0 && (
+        <nav aria-label={`其他${deck.type}牌組攻略`} className="mt-12">
+          <h2 className="font-serif text-lg font-bold text-[#3C382F]">其他{deck.type}牌組攻略</h2>
+          <div className="mt-4 grid grid-cols-3 gap-4 sm:grid-cols-4 md:grid-cols-5">
+            {sameTypeDecks.map((d) => (
+              <Link
+                key={d.slug}
+                href={`/deck-guides?deck=${encodeURIComponent(d.slug)}`}
+                className="group flex flex-col gap-2"
+              >
+                <DeckGlyph deck={d} sizes="160px" />
+                <p className="font-serif text-sm font-bold leading-snug text-[#3C382F] group-hover:underline">
+                  {deckLabel(d.nameZh)}攻略
+                </p>
+              </Link>
+            ))}
+          </div>
+        </nav>
+      )}
     </div>
   );
 }

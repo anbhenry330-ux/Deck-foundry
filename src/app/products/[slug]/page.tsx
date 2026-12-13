@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { TrendingUp } from "lucide-react";
+import { BookOpen, TrendingUp } from "lucide-react";
+import { getDeckGuide } from "@/data/deck-guides";
 import { getProductBySlug, getProducts } from "@/lib/store";
 import { DecklistViewer } from "@/components/DecklistViewer";
 import { OrderCTA } from "@/components/OrderCTA";
@@ -215,6 +216,16 @@ export default async function ProductDetailPage({
             >
               <TrendingUp className="h-4 w-4" strokeWidth={1.5} />
               查看「{matchedDeck.nameZh}」近期上位戰績
+            </Link>
+          )}
+
+          {matchedDeck && getDeckGuide(matchedDeck.slug) && (
+            <Link
+              href={`/deck-guides?deck=${encodeURIComponent(matchedDeck.slug)}`}
+              className="mt-2 flex w-fit items-center gap-1.5 text-sm text-[#3C382F]/70 underline-offset-2 hover:text-[#3C382F] hover:underline"
+            >
+              <BookOpen className="h-4 w-4" strokeWidth={1.5} />
+              查看「{matchedDeck.nameZh}」牌組攻略
             </Link>
           )}
         </div>

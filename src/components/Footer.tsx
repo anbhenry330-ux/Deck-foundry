@@ -106,6 +106,12 @@ export function Footer() {
           <div className="mt-10 flex flex-col gap-3 border-t border-[#3C382F]/10 pt-6 text-xs text-[#3C382F]/50 sm:flex-row sm:items-center sm:justify-between">
             <span>© {new Date().getFullYear()} 構築所 Deck Foundry. All rights reserved.</span>
             <div className="flex gap-5 font-medium">
+              <Link href="/deck-guides" className="hover:text-[#3C382F]">
+                牌組攻略
+              </Link>
+              <Link href="/tournament-results" className="hover:text-[#3C382F]">
+                上位卡表
+              </Link>
               <Link href="/about" className="hover:text-[#3C382F]">
                 關於我們
               </Link>

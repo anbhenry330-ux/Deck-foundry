@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ChevronLeft, ChevronRight, ShoppingBag } from "lucide-react";
+import { BookOpen, ChevronLeft, ChevronRight, ShoppingBag } from "lucide-react";
+import { getDeckGuide } from "@/data/deck-guides";
 import { sortedResults, tournamentResults } from "@/data/tournament-results";
 import { DECK_TYPE_ORDER, matchDeckByProductName, tierList } from "@/data/tier-list";
 import { ResultCard } from "@/components/ResultCard";
@@ -185,6 +186,16 @@ export async function TournamentResultsView({ deck: deckSlug, page: rawPage }: {
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#3C382F]/80">
           {deck.nameZh}屬於 PTCG {deck.type}上位環境牌組，以下彙整國外各大賽事的上位卡表，依賽事時間由新到舊排列，提供訓練家作為組牌參考。
         </p>
+
+        {getDeckGuide(deck.slug) && (
+          <Link
+            href={`/deck-guides?deck=${encodeURIComponent(deck.slug)}`}
+            className="mt-3 flex w-fit items-center gap-1.5 text-sm font-medium text-[#3C382F]/70 underline decoration-[#D9CEB4] decoration-2 underline-offset-4 hover:text-[#3C382F]"
+          >
+            <BookOpen className="h-4 w-4" strokeWidth={1.5} />
+            查看{deck.nameZh}牌組攻略：打法與致勝關鍵 →
+          </Link>
+        )}
 
         {matchedProduct && (
           <Link
