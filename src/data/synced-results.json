@@ -1,5 +1,93 @@
 [
   {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/4122kat/status/2133526437416030453",
+    "decklistUrl": "https://ptcgtw.shop/?s=PF10079"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/BO_250okayama/status/2133543258496421922",
+    "decklistUrl": "https://ptcgtw.shop/?s=JX40598"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/bookeniwa10229/status/2133510157036618129",
+    "decklistUrl": "https://ptcgtw.shop/?s=KZ26462"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/rabsuke115/status/2133504883567567002",
+    "decklistUrl": "https://ptcgtw.shop/?s=BD93590"
+  },
+  {
+    "deckSlug": "malamar",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/saihatoy/status/2133522861050769917",
+    "decklistUrl": "https://ptcgtw.shop/?s=VQ49421"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/sakaki_tcg/status/2133551661335609704",
+    "decklistUrl": "https://ptcgtw.shop/?s=TN57374"
+  },
+  {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/tcgshopFIRST/status/2133554088688463971",
+    "decklistUrl": "https://ptcgtw.shop/?s=CR33152"
+  },
+  {
+    "deckSlug": "greninja",
+    "date": "2026-12-18",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/torepla_nishio/status/2133461339586830619",
+    "decklistUrl": "https://ptcgtw.shop/?s=FT44724"
+  },
+  {
     "deckSlug": "ground-dragapult",
     "date": "2026-12-17",
     "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター日本橋3号店",
