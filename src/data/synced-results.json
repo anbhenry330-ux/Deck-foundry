@@ -1,5 +1,16 @@
 [
   {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/0908_akichi/status/2134202432959947058",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZU97470"
+  },
+  {
     "deckSlug": "slowking",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -9,6 +20,17 @@
     "placement": 2,
     "standingsUrl": "https://x.com/235uranium92/status/2134189852900147509",
     "decklistUrl": "https://ptcgtw.shop/?s=JD83732"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/5Mn9d3ceDX2nzE7/status/2134249270274601106",
+    "decklistUrl": "https://ptcgtw.shop/?s=SX37154"
   },
   {
     "deckSlug": "raging-bolt",
@@ -33,6 +55,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=ZF91515"
   },
   {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/BMike_pokemon/status/2133833605638197384",
+    "decklistUrl": "https://ptcgtw.shop/?s=FJ14242"
+  },
+  {
     "deckSlug": "ghost-dragapult",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -42,6 +75,17 @@
     "placement": null,
     "standingsUrl": "https://x.com/bomb_84/status/2134199033229099280",
     "decklistUrl": "https://ptcgtw.shop/?s=RM12224"
+  },
+  {
+    "deckSlug": "festival-dance",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/cardrush_akiba0/status/2133893356178862570",
+    "decklistUrl": "https://ptcgtw.shop/?s=VV17592"
   },
   {
     "deckSlug": "dragapult-ex",
@@ -55,6 +99,28 @@
     "decklistUrl": "https://ptcgtw.shop/?s=UA43840"
   },
   {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/CK_mizonokuchi/status/2133904692778615264",
+    "decklistUrl": "https://ptcgtw.shop/?s=MZ74848"
+  },
+  {
+    "deckSlug": "alakazam",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/co65w/status/2134198464187879798",
+    "decklistUrl": "https://ptcgtw.shop/?s=NT72974"
+  },
+  {
     "deckSlug": "blaziken-dragapult",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -64,6 +130,61 @@
     "placement": 1,
     "standingsUrl": "https://x.com/da_ptcg/status/2134206045178535970",
     "decklistUrl": "https://ptcgtw.shop/?s=ZB79399"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/dondondonguri44/status/2134185761721254140",
+    "decklistUrl": "https://ptcgtw.shop/?s=BC89079"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/dwl72u/status/2134253012009005188",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZR28275"
+  },
+  {
+    "deckSlug": "zoroark",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/eMI_PK_/status/2134234545327116398",
+    "decklistUrl": "https://ptcgtw.shop/?s=US34176"
+  },
+  {
+    "deckSlug": "honey-serpent",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/GS_erroy/status/2134232111930540462",
+    "decklistUrl": "https://ptcgtw.shop/?s=SC36939"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/ha_____ra/status/2134185009070399748",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZX96800"
   },
   {
     "deckSlug": "garchomp",
@@ -99,6 +220,28 @@
     "decklistUrl": "https://ptcgtw.shop/?s=GA66766"
   },
   {
+    "deckSlug": "garchomp",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/hiiro_yui1995/status/2134231907919622407",
+    "decklistUrl": "https://ptcgtw.shop/?s=SW49467"
+  },
+  {
+    "deckSlug": "slowking",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Hiromine100ka/status/2133845572146901016",
+    "decklistUrl": "https://ptcgtw.shop/?s=DN24744"
+  },
+  {
     "deckSlug": "ground-dragapult",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -108,6 +251,61 @@
     "placement": null,
     "standingsUrl": "https://x.com/honey0326/status/2134189351861141789",
     "decklistUrl": "https://ptcgtw.shop/?s=DC23440"
+  },
+  {
+    "deckSlug": "zoroark",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/horou_pokec/status/2134178617714463142",
+    "decklistUrl": "https://ptcgtw.shop/?s=DR20481"
+  },
+  {
+    "deckSlug": "slowking",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/ikura11/status/2134205893948694872",
+    "decklistUrl": "https://ptcgtw.shop/?s=FL67200"
+  },
+  {
+    "deckSlug": "alakazam",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Iy0cK/status/2133911958760173713",
+    "decklistUrl": "https://ptcgtw.shop/?s=VL86676"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/jun0510pokeca/status/2134190034647736578",
+    "decklistUrl": "https://ptcgtw.shop/?s=WH24508"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/k_hooin/status/2134200574166159604",
+    "decklistUrl": "https://ptcgtw.shop/?s=RZ99362"
   },
   {
     "deckSlug": "archaludon",
@@ -132,6 +330,50 @@
     "decklistUrl": "https://ptcgtw.shop/?s=WJ31208"
   },
   {
+    "deckSlug": "gou-zan-gou",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/kankun0614/status/2134249227136176311",
+    "decklistUrl": "https://ptcgtw.shop/?s=TR80117"
+  },
+  {
+    "deckSlug": "honey-serpent",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/kat08marinesnow/status/2134267590302482656",
+    "decklistUrl": "https://ptcgtw.shop/?s=LR34214"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/kawaT612/status/2133837813615612291",
+    "decklistUrl": "https://ptcgtw.shop/?s=WV87066"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/kentaro26774782/status/2134229201679245412",
+    "decklistUrl": "https://ptcgtw.shop/?s=LB18223"
+  },
+  {
     "deckSlug": "ground-dragapult",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -141,6 +383,17 @@
     "placement": null,
     "standingsUrl": "https://x.com/KoeKur/status/2134191101351514412",
     "decklistUrl": "https://ptcgtw.shop/?s=CF62728"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/kzk2624/status/2134250279621267601",
+    "decklistUrl": "https://ptcgtw.shop/?s=QY71388"
   },
   {
     "deckSlug": "raging-bolt",
@@ -154,6 +407,94 @@
     "decklistUrl": "https://ptcgtw.shop/?s=JD45151"
   },
   {
+    "deckSlug": "zoroark",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Lucazoro_bt89/status/2134212224860475855",
+    "decklistUrl": "https://ptcgtw.shop/?s=UW75788"
+  },
+  {
+    "deckSlug": "dragapult-ex",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/masakichi_pandp/status/2134199495655370949",
+    "decklistUrl": "https://ptcgtw.shop/?s=CN78159"
+  },
+  {
+    "deckSlug": "slowking",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/master_heisei/status/2134192605017817206",
+    "decklistUrl": "https://ptcgtw.shop/?s=HP46254"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Megu_poke0322/status/2134268361509155227",
+    "decklistUrl": "https://ptcgtw.shop/?s=MT84370"
+  },
+  {
+    "deckSlug": "zoroark",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/mi8471520666086/status/2134238894501830670",
+    "decklistUrl": "https://ptcgtw.shop/?s=HF96194"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/MMMT0607/status/2133856358164553904",
+    "decklistUrl": "https://ptcgtw.shop/?s=JY92094"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Moon_4576/status/2134218388620955940",
+    "decklistUrl": "https://ptcgtw.shop/?s=SU87816"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/moroheiyaheihei/status/2134219139757789663",
+    "decklistUrl": "https://ptcgtw.shop/?s=LC58121"
+  },
+  {
     "deckSlug": "ground-dragapult",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -163,6 +504,28 @@
     "placement": null,
     "standingsUrl": "https://x.com/motimotimotti7/status/2134208610318397875",
     "decklistUrl": "https://ptcgtw.shop/?s=KK42732"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/MSQRD_PotO/status/2134240647062466610",
+    "decklistUrl": "https://ptcgtw.shop/?s=FN80171"
+  },
+  {
+    "deckSlug": "dragapult-ex",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Myi9RldieP94875/status/2134212584132001839",
+    "decklistUrl": "https://ptcgtw.shop/?s=BP29375"
   },
   {
     "deckSlug": "ground-dragapult",
@@ -176,6 +539,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=RU20716"
   },
   {
+    "deckSlug": "alakazam",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/nappa199905052/status/2134201097770389674",
+    "decklistUrl": "https://ptcgtw.shop/?s=RW40837"
+  },
+  {
     "deckSlug": "lopunny",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -185,6 +559,39 @@
     "placement": 1,
     "standingsUrl": "https://x.com/nonichan_zero/status/2134234647030870383",
     "decklistUrl": "https://ptcgtw.shop/?s=FZ10200"
+  },
+  {
+    "deckSlug": "garchomp",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/OhkaTcg/status/2133908633448804577",
+    "decklistUrl": "https://ptcgtw.shop/?s=KR14096"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/pcg_ru/status/2134192355414786525",
+    "decklistUrl": "https://ptcgtw.shop/?s=HM62314"
+  },
+  {
+    "deckSlug": "starmie-froslass",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/pcg_shark/status/2134247845775757493",
+    "decklistUrl": "https://ptcgtw.shop/?s=AL39391"
   },
   {
     "deckSlug": "blaziken-dragapult",
@@ -209,6 +616,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=RX43208"
   },
   {
+    "deckSlug": "slowking",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/pokekame001/status/2134249035137753542",
+    "decklistUrl": "https://ptcgtw.shop/?s=LC79200"
+  },
+  {
     "deckSlug": "blaziken-dragapult",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -231,6 +649,28 @@
     "decklistUrl": "https://ptcgtw.shop/?s=CY82701"
   },
   {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Raco_BIGLOVE/status/2134242437426299348",
+    "decklistUrl": "https://ptcgtw.shop/?s=XA55561"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/RarePokeca/status/2134242051768410538",
+    "decklistUrl": "https://ptcgtw.shop/?s=DA22658"
+  },
+  {
     "deckSlug": "slowking",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -242,6 +682,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=QW20404"
   },
   {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/rezolululu/status/2134209762967298226",
+    "decklistUrl": "https://ptcgtw.shop/?s=XZ37536"
+  },
+  {
     "deckSlug": "honey-serpent",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -251,6 +702,17 @@
     "placement": null,
     "standingsUrl": "https://x.com/SH0G0_poke/status/2134190177405088018",
     "decklistUrl": "https://ptcgtw.shop/?s=ZF92218"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/shop_VOW/status/2133902793593569790",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZG69313"
   },
   {
     "deckSlug": "ground-dragapult",
@@ -275,6 +737,28 @@
     "decklistUrl": "https://ptcgtw.shop/?s=UA84024"
   },
   {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/srap_pokeca/status/2133945839248937073",
+    "decklistUrl": "https://ptcgtw.shop/?s=LA91542"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/subuta619/status/2134241476075028746",
+    "decklistUrl": "https://ptcgtw.shop/?s=PU85007"
+  },
+  {
     "deckSlug": "lucario",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -297,6 +781,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=RZ17314"
   },
   {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/taka_v_pcg/status/2134217060242899047",
+    "decklistUrl": "https://ptcgtw.shop/?s=HG22032"
+  },
+  {
     "deckSlug": "ghost-dragapult",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -306,6 +801,39 @@
     "placement": null,
     "standingsUrl": "https://x.com/takomanpoke/status/2134185429113159722",
     "decklistUrl": "https://ptcgtw.shop/?s=VL37519"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/takoyakinanone/status/2134207355860799772",
+    "decklistUrl": "https://ptcgtw.shop/?s=GW85285"
+  },
+  {
+    "deckSlug": "greninja",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/teiou_12/status/2133843410729754945",
+    "decklistUrl": "https://ptcgtw.shop/?s=KN52518"
+  },
+  {
+    "deckSlug": "garchomp",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/tifhtvnih/status/2134183195952488502",
+    "decklistUrl": "https://ptcgtw.shop/?s=HB27998"
   },
   {
     "deckSlug": "festival-dance",
@@ -330,6 +858,61 @@
     "decklistUrl": "https://ptcgtw.shop/?s=XM37770"
   },
   {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-19",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/touchxxKDT/status/2133795708662919205",
+    "decklistUrl": "https://ptcgtw.shop/?s=PX79662"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://x.com/tsubasa5255/status/2134196972613701892",
+    "decklistUrl": "https://ptcgtw.shop/?s=GQ52341"
+  },
+  {
+    "deckSlug": "hua-yin",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://x.com/uniuni5_/status/2134197511460212849",
+    "decklistUrl": "https://ptcgtw.shop/?s=RX95536"
+  },
+  {
+    "deckSlug": "greninja",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/yama_a_3/status/2134238220628165099",
+    "decklistUrl": "https://ptcgtw.shop/?s=LV36543"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/yamayoshi1026/status/2133870702587740640",
+    "decklistUrl": "https://ptcgtw.shop/?s=AB34974"
+  },
+  {
     "deckSlug": "lucario",
     "date": "2026-12-19",
     "tournamentNameZh": "シティリーグ",
@@ -339,6 +922,28 @@
     "placement": null,
     "standingsUrl": "https://x.com/yoshiki_0126_/status/2134179162172825789",
     "decklistUrl": "https://ptcgtw.shop/?s=FA39647"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/Yutogeme0214/status/2134198398341529641",
+    "decklistUrl": "https://ptcgtw.shop/?s=LB44283"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-19",
+    "tournamentNameZh": "シティリーグ",
+    "tournamentNameEn": "シティリーグ",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/zwq3w8/status/2134267210151727393",
+    "decklistUrl": "https://ptcgtw.shop/?s=CS86311"
   },
   {
     "deckSlug": "mega-kangaskhan",
