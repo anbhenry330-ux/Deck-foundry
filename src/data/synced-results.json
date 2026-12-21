@@ -1,5 +1,753 @@
 [
   {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/32pRyM-ZD0ChL-yMyyyU",
+    "decklistUrl": "https://ptcgtw.shop/?s=XA64692"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 5,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/44c888-JOzcpB-G8xGx8",
+    "decklistUrl": "https://ptcgtw.shop/?s=HP24393"
+  },
+  {
+    "deckSlug": "greninja",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 13,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/48GY88-etzYtB-xDc8Jx",
+    "decklistUrl": "https://ptcgtw.shop/?s=JB83162"
+  },
+  {
+    "deckSlug": "festival-dance",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 6,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/55bVVF-wMunMZ-kbkkVF",
+    "decklistUrl": "https://ptcgtw.shop/?s=PQ70945"
+  },
+  {
+    "deckSlug": "grimmsnarl",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 14,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/88xc8x-HDz0cF-xG4xcK",
+    "decklistUrl": "https://ptcgtw.shop/?s=MW35465"
+  },
+  {
+    "deckSlug": "zoroark",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 3,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/88xDx8-UXAi1x-x8cG88",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZS68145"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 8,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/8c48D8-hDedLN-xxcc8G",
+    "decklistUrl": "https://ptcgtw.shop/?s=JW48867"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 14,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/8xDKcx-JknvvB-GcxGG8",
+    "decklistUrl": "https://ptcgtw.shop/?s=HT81407"
+  },
+  {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 6,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/9LLLLn-GbQyCO-nPLLQL",
+    "decklistUrl": "https://ptcgtw.shop/?s=LX33477"
+  },
+  {
+    "deckSlug": "alakazam",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 9,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/9Ngnni-MZd6p1-HgnnLN",
+    "decklistUrl": "https://ptcgtw.shop/?s=LY25523"
+  },
+  {
+    "deckSlug": "zoroark",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 9,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/axGDx8-6SzwTR-8x44cY",
+    "decklistUrl": "https://ptcgtw.shop/?s=NN90368"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 3,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/c88aax-9oSFlk-G8D8ax",
+    "decklistUrl": "https://ptcgtw.shop/?s=UG25245"
+  },
+  {
+    "deckSlug": "hua-yin",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 10,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/cGxDcG-jH45wO-xD88x8",
+    "decklistUrl": "https://ptcgtw.shop/?s=CY77153"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 14,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/cx8cxc-c7mNhE-cGG888",
+    "decklistUrl": "https://ptcgtw.shop/?s=HT14801"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/cxGYYD-uu37Gz-8cc8x8",
+    "decklistUrl": "https://ptcgtw.shop/?s=RN35365"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 12,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/D48G8x-Wfb0KV-8xc8a8",
+    "decklistUrl": "https://ptcgtw.shop/?s=JC89239"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 7,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/dkwkFk-69LHAH-kFkVbk",
+    "decklistUrl": "https://ptcgtw.shop/?s=UA57496"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 16,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/EMyypp-gQarqE-RyMMyp",
+    "decklistUrl": "https://ptcgtw.shop/?s=XB85926"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 3,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/fbVFFk-NBgJbU-V5Vkkw",
+    "decklistUrl": "https://ptcgtw.shop/?s=DB28259"
+  },
+  {
+    "deckSlug": "venusaur",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 11,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/FFbVfk-mOmzm4-VFVkvk",
+    "decklistUrl": "https://ptcgtw.shop/?s=FX98935"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 13,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/ffVkkF-pgjO9B-kkkfVb",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZV40289"
+  },
+  {
+    "deckSlug": "greninja",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 5,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/FkkVkw-CwJuno-kkFkkb",
+    "decklistUrl": "https://ptcgtw.shop/?s=JH17798"
+  },
+  {
+    "deckSlug": "slowking",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 5,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/FVwbvd-FoGm15-VkkkkV",
+    "decklistUrl": "https://ptcgtw.shop/?s=KA49659"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 10,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/G8c888-mYXKzn-cxxx48",
+    "decklistUrl": "https://ptcgtw.shop/?s=LV18679"
+  },
+  {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 13,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/G8Jc4x-POz5pf-xYx88G",
+    "decklistUrl": "https://ptcgtw.shop/?s=FG46864"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 12,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/Gx884c-6VuxHM-YxGD88",
+    "decklistUrl": "https://ptcgtw.shop/?s=PB45076"
+  },
+  {
+    "deckSlug": "greninja",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/Gx888G-5puUGU-ca8xGx",
+    "decklistUrl": "https://ptcgtw.shop/?s=HB33477"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 16,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/GxYDx8-wCqI9q-8G88xc",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZN61896"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/k5VVFd-In3r0p-VkFFkb",
+    "decklistUrl": "https://ptcgtw.shop/?s=BG45476"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 7,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/kfdkVb-h7nYT7-FVkwkv",
+    "decklistUrl": "https://ptcgtw.shop/?s=LC87806"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 7,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/kFf51k-gWkZMB-Vkkbvk",
+    "decklistUrl": "https://ptcgtw.shop/?s=NT28433"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 11,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/kVVv1F-Se32qO-vbkfkk",
+    "decklistUrl": "https://ptcgtw.shop/?s=YT18068"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 10,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/L9nnPg-19RC7j-n6niLQ",
+    "decklistUrl": "https://ptcgtw.shop/?s=MV41377"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 16,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/LnLngn-Ht4YUw-gN9PnL",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZG41057"
+  },
+  {
+    "deckSlug": "archaludon",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 10,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/MMpyUy-4ze9HM-MMMyR3",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZQ22376"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 16,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/MypMMp-Ip95BM-RyyyMM",
+    "decklistUrl": "https://ptcgtw.shop/?s=NJ82285"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 8,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/MyX2pR-cDWzW8-Mpy2Uy",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZV52412"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/nHnn9N-3Uk8KS-HQgLQL",
+    "decklistUrl": "https://ptcgtw.shop/?s=YL49137"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 9,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/nLn9nn-KozWqz-ngiNLL",
+    "decklistUrl": "https://ptcgtw.shop/?s=JL69289"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 15,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/NnQnL9-ujMcv5-nQnnng",
+    "decklistUrl": "https://ptcgtw.shop/?s=WV68488"
+  },
+  {
+    "deckSlug": "zoroark",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/py2MMR-DpfzHi-XyyXMy",
+    "decklistUrl": "https://ptcgtw.shop/?s=QH80650"
+  },
+  {
+    "deckSlug": "alakazam",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 4,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/py3MpR-tetMJS-yyyyMM",
+    "decklistUrl": "https://ptcgtw.shop/?s=YL68711"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 5,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/pyypRy-uy08Y8-MM2ppp",
+    "decklistUrl": "https://ptcgtw.shop/?s=BS59034"
+  },
+  {
+    "deckSlug": "garchomp",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 9,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/RM2pSU-nC6uJz-SyypMy",
+    "decklistUrl": "https://ptcgtw.shop/?s=JM34549"
+  },
+  {
+    "deckSlug": "festival-dance",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 4,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/SRMypM-iNFVwi-yppy2M",
+    "decklistUrl": "https://ptcgtw.shop/?s=RD23853"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 11,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/SyMypR-DAWO01-MpyXy2",
+    "decklistUrl": "https://ptcgtw.shop/?s=HK57261"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 4,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/UMMRUy-VKD44A-yXpRXy",
+    "decklistUrl": "https://ptcgtw.shop/?s=HC33208"
+  },
+  {
+    "deckSlug": "archaludon",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/UyEyMp-o9YUxV-MRpyyU",
+    "decklistUrl": "https://ptcgtw.shop/?s=RU56351"
+  },
+  {
+    "deckSlug": "mega-kangaskhan",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/VbFbkF-2PHW6A-kVVkkk",
+    "decklistUrl": "https://ptcgtw.shop/?s=GK52746"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 7,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/VkFbfk-MFKv5E-kFkbfv",
+    "decklistUrl": "https://ptcgtw.shop/?s=WB24328"
+  },
+  {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 5,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/vVbbvF-LorHbM-kvk5FV",
+    "decklistUrl": "https://ptcgtw.shop/?s=RN11712"
+  },
+  {
+    "deckSlug": "slowking",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 8,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/VVbwkk-xIXxNi-Vkkwbk",
+    "decklistUrl": "https://ptcgtw.shop/?s=XN55238"
+  },
+  {
+    "deckSlug": "gou-zan-gou",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 3,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/wk5wVV-STOUfk-kkkkbF",
+    "decklistUrl": "https://ptcgtw.shop/?s=AV32680"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トレカショップVOW",
+    "tournamentNameEn": "CityLeague2027 S2 トレカショップVOW",
+    "region": "日本",
+    "player": "無",
+    "placement": 6,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/x8cG4x-J6jcQE-8x8888",
+    "decklistUrl": "https://ptcgtw.shop/?s=QR85364"
+  },
+  {
+    "deckSlug": "archaludon",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 4,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/xcG84G-UaqPfU-88D8xc",
+    "decklistUrl": "https://ptcgtw.shop/?s=LQ13313"
+  },
+  {
+    "deckSlug": "dragon-diglett",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 4,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/xcKGY8-j0W5ww-YcGx88",
+    "decklistUrl": "https://ptcgtw.shop/?s=AK28088"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 6,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/xx8c8G-wZNUQJ-8888cx",
+    "decklistUrl": "https://ptcgtw.shop/?s=XD38226"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/Xyy3pR-rDmi8d-pyMMpy",
+    "decklistUrl": "https://ptcgtw.shop/?s=TL25683"
+  },
+  {
+    "deckSlug": "alakazam",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 16,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yMEMpU-TgZ79I-ySyRyp",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZC75324"
+  },
+  {
+    "deckSlug": "lucario",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 15,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yMpyMy-9VInvT-MpRXMM",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZZ60030"
+  },
+  {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 13,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yMUypX-p0RnE3-ypRyyM",
+    "decklistUrl": "https://ptcgtw.shop/?s=LA65809"
+  },
+  {
+    "deckSlug": "rayquaza",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 12,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/ypMRMy-NmRNra-UyR3MM",
+    "decklistUrl": "https://ptcgtw.shop/?s=CH99101"
+  },
+  {
+    "deckSlug": "festival-dance",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 秋葉原チェルモ",
+    "tournamentNameEn": "CityLeague2027 S2 秋葉原チェルモ",
+    "region": "日本",
+    "player": "無",
+    "placement": 7,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yR2yR2-gcpl31-ypMSyy",
+    "decklistUrl": "https://ptcgtw.shop/?s=NR62676"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 15,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yRyMpU-QwwWHU-MXyyyX",
+    "decklistUrl": "https://ptcgtw.shop/?s=ZX84924"
+  },
+  {
+    "deckSlug": "zoroark",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 8,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yy2RXX-Wx7Ict-MyXypS",
+    "decklistUrl": "https://ptcgtw.shop/?s=UL28252"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　川越駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 6,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yy2UMM-YjSvcM-pyyRUy",
+    "decklistUrl": "https://ptcgtw.shop/?s=XN64554"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "tournamentNameEn": "CityLeague2027 S2 ドラゴンスター秋葉原駅前店",
+    "region": "日本",
+    "player": "無",
+    "placement": 14,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yyMy3S-ZElSd9-3MRypM",
+    "decklistUrl": "https://ptcgtw.shop/?s=YW12432"
+  },
+  {
+    "deckSlug": "garchomp",
+    "date": "2026-12-21",
+    "tournamentNameZh": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "tournamentNameEn": "CityLeague2027 S2 BOOKOFF SUPER BAZAAR 307号枚方池之宮店",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yypy3p-dzMFxl-yypMRy",
+    "decklistUrl": "https://ptcgtw.shop/?s=CL26940"
+  },
+  {
     "deckSlug": "slowking",
     "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 フルコンプPLAYERS CENTER札幌駅前店",
@@ -174,6 +922,17 @@
     "placement": 16,
     "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/48xDK8-WBJAQ3-KY8Gcx",
     "decklistUrl": "https://ptcgtw.shop/?s=BK19869"
+  },
+  {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 6,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/4D8YxG-0z7QFy-J88cDx",
+    "decklistUrl": "https://ptcgtw.shop/?s=LB38033"
   },
   {
     "deckSlug": "garchomp",
@@ -660,6 +1419,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=DW92656"
   },
   {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 7,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/8x8x4K-C6mQ9T-G88GGx",
+    "decklistUrl": "https://ptcgtw.shop/?s=LS50135"
+  },
+  {
     "deckSlug": "garchomp",
     "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 Japan TCG Center吉祥寺駅北口店",
@@ -816,6 +1586,17 @@
   {
     "deckSlug": "garchomp",
     "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 8,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/9nngng-WqvYuH-LnQnnL",
+    "decklistUrl": "https://ptcgtw.shop/?s=XH68073"
+  },
+  {
+    "deckSlug": "garchomp",
+    "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ新浜松駅前",
     "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ新浜松駅前",
     "region": "日本",
@@ -878,6 +1659,17 @@
     "placement": 2,
     "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/axx8KD-RUlD0n-GG84Kx",
     "decklistUrl": "https://ptcgtw.shop/?s=JB41287"
+  },
+  {
+    "deckSlug": "slowking",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 9,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/axx8x8-YoDCva-DGc8cc",
+    "decklistUrl": "https://ptcgtw.shop/?s=TY64159"
   },
   {
     "deckSlug": "blaziken-dragapult",
@@ -1232,6 +2024,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=KY78079"
   },
   {
+    "deckSlug": "raging-bolt",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 1,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/DKaDG8-5DABVt-G8xD8x",
+    "decklistUrl": "https://ptcgtw.shop/?s=GJ87570"
+  },
+  {
     "deckSlug": "ghost-dragapult",
     "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 Japan TCG Center吉祥寺駅北口店",
@@ -1362,6 +2165,17 @@
     "placement": 12,
     "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/FbvVbv-0GKwJK-k1VkVb",
     "decklistUrl": "https://ptcgtw.shop/?s=VL49355"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 15,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/FbVvkV-ilC63N-kkkkbF",
+    "decklistUrl": "https://ptcgtw.shop/?s=TS73412"
   },
   {
     "deckSlug": "greninja",
@@ -1859,6 +2673,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=PC45746"
   },
   {
+    "deckSlug": "lucario",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 14,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/gLnngL-Hpvve0-H6Hnn9",
+    "decklistUrl": "https://ptcgtw.shop/?s=QX26737"
+  },
+  {
     "deckSlug": "alakazam",
     "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　柏駅前",
@@ -2286,6 +3111,17 @@
     "placement": 9,
     "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/kbfkwV-RdJjHW-vVw1kV",
     "decklistUrl": "https://ptcgtw.shop/?s=XL70536"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 13,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/kbkkwk-a01hL8-VvvVdf",
+    "decklistUrl": "https://ptcgtw.shop/?s=PV30303"
   },
   {
     "deckSlug": "garchomp",
@@ -3597,6 +4433,28 @@
     "decklistUrl": "https://ptcgtw.shop/?s=TY80834"
   },
   {
+    "deckSlug": "ghost-dragapult",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 11,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/nLgg9n-kOYRJC-gnn9LQ",
+    "decklistUrl": "https://ptcgtw.shop/?s=TD39597"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 4,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/nLH96P-EdB9Jk-NLLi6n",
+    "decklistUrl": "https://ptcgtw.shop/?s=HJ22187"
+  },
+  {
     "deckSlug": "honey-serpent",
     "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 トレカショップ竜のしっぽ　姫路店",
@@ -4609,6 +5467,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=XK17141"
   },
   {
+    "deckSlug": "festival-dance",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 5,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/VdVkkw-R03Dlm-kfkk5b",
+    "decklistUrl": "https://ptcgtw.shop/?s=BD29364"
+  },
+  {
     "deckSlug": "rayquaza",
     "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 宝島　多治見店",
@@ -4937,6 +5806,17 @@
     "placement": 11,
     "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/vVVbwb-RB2hRk-vvkk1V",
     "decklistUrl": "https://ptcgtw.shop/?s=ZU34821"
+  },
+  {
+    "deckSlug": "garchomp",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 10,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/VVVkVk-dibzuk-wkbdwk",
+    "decklistUrl": "https://ptcgtw.shop/?s=GX28611"
   },
   {
     "deckSlug": "toucannon",
@@ -5291,6 +6171,17 @@
     "decklistUrl": "https://ptcgtw.shop/?s=RL19181"
   },
   {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 3,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/XMyMME-CJKTz8-yMRU3S",
+    "decklistUrl": "https://ptcgtw.shop/?s=XY27361"
+  },
+  {
     "deckSlug": "lucario",
     "date": "2026-12-20",
     "tournamentNameZh": "CityLeague2027 S2 トレカショップ竜のしっぽ　姫路店",
@@ -5641,6 +6532,17 @@
     "placement": 11,
     "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yRMyMR-a7LHFf-23RyMU",
     "decklistUrl": "https://ptcgtw.shop/?s=PY72520"
+  },
+  {
+    "deckSlug": "hua-yin",
+    "date": "2026-12-20",
+    "tournamentNameZh": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "tournamentNameEn": "CityLeague2027 S2 トーナメントセンターバトロコ　新津田沼駅前",
+    "region": "日本",
+    "player": "無",
+    "placement": 2,
+    "standingsUrl": "https://www.pokemon-card.com/deck/confirm.html/deckID/yRpSyy-FtuHnq-p2MyXM",
+    "decklistUrl": "https://ptcgtw.shop/?s=KY98194"
   },
   {
     "deckSlug": "ghost-dragapult",
