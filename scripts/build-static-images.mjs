@@ -5,16 +5,17 @@ import path from "node:path";
 import sharp from "sharp";
 
 const WIDTHS = [384, 828, 1920]; // 需與 StaticImage.tsx 一致
-const DIRS = ["", "decks", "payment", "card-types"];
+const CARD_DIR = "decks/cards/tw"; // 卡圖只需要小縮圖，放大時直接用原檔（見 CardImage.tsx）
+const DIRS = ["", "decks", "payment", "card-types", CARD_DIR];
 const OUT = "public/_img";
 
 const jobs = [];
 for (const dir of DIRS) {
   await mkdir(path.join(OUT, dir), { recursive: true });
   for (const entry of await readdir(path.join("public", dir), { withFileTypes: true })) {
-    if (!entry.isFile() || !/\.(png|jpe?g)$/i.test(entry.name)) continue;
+    if (!entry.isFile() || !/\.(png|jpe?g|webp)$/i.test(entry.name)) continue;
     const src = path.join("public", dir, entry.name);
-    for (const width of WIDTHS) jobs.push({ src, width, out: path.join(OUT, dir, `${entry.name}.${width}.webp`) });
+    for (const width of dir === CARD_DIR ? [384] : WIDTHS) jobs.push({ src, width, out: path.join(OUT, dir, `${entry.name}.${width}.webp`) });
   }
 }
 

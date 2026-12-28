@@ -1,3 +1,5 @@
+import storedCardImageIds from "./card-images.json";
+
 /**
  * 完整 60 張構築卡表資料，用於牌組攻略頁的「可投入卡牌」逐卡展示區。
  *
@@ -3090,6 +3092,9 @@ export function getDeckCardList(slug: string): DeckCardGroup[] | undefined {
   return deckCardLists[slug];
 }
 
+// 由 scripts/sync-card-images.mjs 維護：已存進 public/decks/cards/tw 的卡圖
+const storedCardImages = new Set<number>(storedCardImageIds);
+
 export function cardImageUrl(
   card: DeckCard,
   size: "XS" | "SM" | "MD" | "LG" = "MD"
@@ -3098,6 +3103,7 @@ export function cardImageUrl(
     return card.image;
   }
   if (card.twId) {
+    if (storedCardImages.has(card.twId)) return `/decks/cards/tw/${card.twId}.webp`;
     const twPadded = String(card.twId).padStart(8, "0");
     return `https://asia.pokemon-card.com/tw/card-img/tw${twPadded}.png`;
   }

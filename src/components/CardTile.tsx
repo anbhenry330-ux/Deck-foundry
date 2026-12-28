@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { ZoomIn } from "lucide-react";
+import { CardImage } from "@/components/CardImage";
 import { cardImageUrl, type DeckCard } from "@/data/deck-cards";
 
 export function CardTile({ card, onClick }: { card: DeckCard; onClick?: () => void }) {
@@ -10,7 +10,7 @@ export function CardTile({ card, onClick }: { card: DeckCard; onClick?: () => vo
       aria-label={`放大檢視 ${card.nameEn}`}
       className="group relative aspect-[5/7] cursor-zoom-in overflow-hidden rounded-lg border border-[#D9CEB4] bg-[#D9CEB4]/10 text-left"
     >
-      <Image
+      <CardImage
         src={cardImageUrl(card, "MD")}
         alt={card.nameEn}
         fill

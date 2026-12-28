@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { LayoutGrid, X } from "lucide-react";
 import {
   cardImageUrl,
@@ -9,6 +8,7 @@ import {
   type DeckCard,
   type DeckCardGroup,
 } from "@/data/deck-cards";
+import { CardImage } from "@/components/CardImage";
 import { CardTile } from "@/components/CardTile";
 
 export function DeckCardShowcase({ cardGroups }: { cardGroups: DeckCardGroup[] }) {
@@ -69,7 +69,7 @@ export function DeckCardShowcase({ cardGroups }: { cardGroups: DeckCardGroup[] }
           >
             {/* 先顯示列表已載入的小圖，大圖下載完再蓋上去，點擊後立即有畫面。
                 sizes 要與 CardTile 相同才會命中快取 */}
-            <Image
+            <CardImage
               src={cardImageUrl(zoomed, "MD")}
               alt=""
               fill
@@ -77,12 +77,11 @@ export function DeckCardShowcase({ cardGroups }: { cardGroups: DeckCardGroup[] }
               className="rounded-lg object-contain"
               loading="eager"
             />
-            <Image
+            <CardImage
               src={cardImageUrl(zoomed, "LG")}
               alt={zoomed.nameEn}
               width={868}
               height={1212}
-              quality={90}
               sizes="(max-width: 640px) 92vw, 512px"
               className="relative h-auto w-full rounded-lg object-contain shadow-2xl"
               priority
