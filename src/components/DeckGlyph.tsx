@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { StaticImage } from "@/components/StaticImage";
 import { Sparkles } from "lucide-react";
 import type { TierDeck } from "@/data/tier-list";
 
@@ -16,7 +16,7 @@ export function DeckGlyph({
       className={`relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-md border border-[#D9CEB4] bg-[#D9CEB4]/20 ${className}`}
     >
       {deck.image ? (
-        <Image
+        <StaticImage
           src={deck.image}
           alt={deck.nameZh}
           fill

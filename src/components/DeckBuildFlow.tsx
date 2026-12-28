@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { StaticImage } from "@/components/StaticImage";
 import { CheckCircle2, XCircle } from "lucide-react";
 
 interface CompositionItem {
@@ -76,7 +76,7 @@ export function DeckBuildFlow() {
               className="rounded-xl border border-[#D9CEB4] bg-[#FBF8F1] p-6 text-center"
             >
               <div className="relative mx-auto aspect-[5/7] w-20 overflow-hidden rounded-md shadow-sm">
-                <Image src={c.image} alt={c.label} fill sizes="80px" className="object-cover" />
+                <StaticImage src={c.image} alt={c.label} fill sizes="80px" className="object-cover" />
               </div>
               <p className="mt-3 text-base text-[#3C382F]/70">{c.label}</p>
               <div className="mt-1 font-serif text-2xl font-black text-[#3C382F]">
@@ -97,7 +97,7 @@ export function DeckBuildFlow() {
               className="rounded-lg border border-[#D9CEB4]/60 bg-[#F2ECE0] p-4 text-center"
             >
               <div className="relative mx-auto aspect-[5/7] w-14 overflow-hidden rounded-md shadow-sm">
-                <Image src={t.image} alt={t.label} fill sizes="56px" className="object-cover" />
+                <StaticImage src={t.image} alt={t.label} fill sizes="56px" className="object-cover" />
               </div>
               <p className="mt-2 text-base text-[#3C382F]/60">{t.label}</p>
               <div className="mt-0.5 font-serif text-base font-bold text-[#3C382F]">

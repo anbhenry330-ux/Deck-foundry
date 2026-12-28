@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { StaticImage } from "@/components/StaticImage";
 import type { Metadata } from "next";
 import {
   ArrowRight,
@@ -215,7 +215,7 @@ export default async function Home() {
                       style={c.imageAspect ? { aspectRatio: c.imageAspect } : undefined}
                     >
                       {c.image ? (
-                        <Image
+                        <StaticImage
                           src={c.image}
                           alt={c.title}
                           fill
@@ -252,7 +252,7 @@ export default async function Home() {
       <section className="px-6 py-20">
         <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
           <Reveal className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
-            <Image
+            <StaticImage
               src="/cover.png"
               alt="構築所工作桌：牌組整理、卡表分析與出貨作業的日常"
               fill
@@ -396,7 +396,7 @@ export default async function Home() {
               <Reveal key={row.label} delay={i * 100}>
                 <div className="flex h-full flex-col items-center gap-3 rounded-xl border border-[#D9CEB4] bg-[#FBF8F1] p-6 text-center">
                   <div className="relative aspect-square w-full max-w-[180px] overflow-hidden rounded-lg">
-                    <Image
+                    <StaticImage
                       src={row.image}
                       alt={row.value}
                       fill

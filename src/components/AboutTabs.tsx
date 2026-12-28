@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import { StaticImage } from "@/components/StaticImage";
 import {
   Hammer,
   ShoppingBag,
@@ -121,7 +121,7 @@ export function AboutTabsView({ tab }: { tab?: string }) {
               </p>
             </div>
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
-              <Image
+              <StaticImage
                 src="/cover.png"
                 alt="構築所工作桌：牌組整理、卡表分析與出貨作業的日常"
                 fill

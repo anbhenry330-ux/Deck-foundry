@@ -44,3 +44,6 @@ dev-check.log
 螢幕擷取畫面*.png
 
 .vercel
+
+# 由 scripts/build-static-images.mjs 於 build 時產生
+/public/_img/

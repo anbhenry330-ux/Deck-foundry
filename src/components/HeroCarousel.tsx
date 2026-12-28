@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import Image from "next/image";
+import { StaticImage } from "@/components/StaticImage";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
@@ -45,7 +45,7 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
             }`}
             aria-hidden={i !== index}
           >
-            <Image
+            <StaticImage
               src={slide.image}
               alt={slide.alt}
               fill
