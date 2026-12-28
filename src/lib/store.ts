@@ -263,17 +263,31 @@ const DEFAULT_IMAGE_SIZE = { width: 1200, height: 400 };
 // Next.js Data Cache 對單一快取項目 2MB 的上限。
 const HEADER_BYTES = 262_144; // 256KB，足夠涵蓋絕大多數 JPEG 的 SOF 區塊
 
-async function fetchImageSize(url: string): Promise<{ width: number; height: number }> {
+/** 從圖床回應的 ETag 取得版本碼；賣家換圖（即使沿用檔名）時版本碼會改變。 */
+export function imageVersion(headers: Headers): string | null {
+  const tag = (headers.get("etag") ?? "").replace(/^W\//, "").replace(/[^A-Za-z0-9]/g, "");
+  return tag ? tag.slice(0, 16) : null;
+}
+
+interface ImageInfo {
+  width: number;
+  height: number;
+  version: string | null;
+}
+
+async function fetchImageInfo(url: string): Promise<ImageInfo> {
+  let version: string | null = null;
   try {
     const res = await fetch(url, {
       headers: { Range: `bytes=0-${HEADER_BYTES - 1}` },
       next: { revalidate: REVALIDATE_SECONDS, tags: [STORE_CACHE_TAG] },
     });
     if (!res.ok && res.status !== 206) throw new Error(`HTTP ${res.status}`);
+    version = imageVersion(res.headers);
     const buf = Buffer.from(await res.arrayBuffer());
     const format = detectImageFormat(buf);
     const size = getImageSize(buf, format);
-    if (size) return size;
+    if (size) return { ...size, version };
 
     // 伺服器可能忽略了 Range、或 SOF 區塊剛好落在 256KB 之外：退回抓整張圖，
     // 但不寫入 Data Cache（大檔案寫入本來就會被拒絕，乾脆直接跳過快取）。
@@ -281,9 +295,9 @@ async function fetchImageSize(url: string): Promise<{ width: number; height: num
     if (!fullRes.ok) throw new Error(`HTTP ${fullRes.status}`);
     const fullBuf = Buffer.from(await fullRes.arrayBuffer());
     const fullFormat = detectImageFormat(fullBuf);
-    return getImageSize(fullBuf, fullFormat) ?? DEFAULT_IMAGE_SIZE;
+    return { ...(getImageSize(fullBuf, fullFormat) ?? DEFAULT_IMAGE_SIZE), version };
   } catch {
-    return DEFAULT_IMAGE_SIZE;
+    return { ...DEFAULT_IMAGE_SIZE, version };
   }
 }
 
@@ -302,7 +316,7 @@ async function fetchProducts(): Promise<Product[]> {
     items.map(async (item) => {
       const slug = slugify(item.name, item.id);
       const imageUrl = IMAGE_BASE + item.imageFilename;
-      const { width, height } = await fetchImageSize(imageUrl);
+      const { width, height, version } = await fetchImageInfo(imageUrl);
       const copy = COPY_OVERRIDES[item.name];
       const currentLotNo = lotNo++;
       const lot = `NO. ${String(currentLotNo).padStart(3, "0")}`;
@@ -315,7 +329,7 @@ async function fetchProducts(): Promise<Product[]> {
         price: item.price,
         lot,
         // 透過本站 /product-image 代理讀取，訪客不會直接連到賣貨便圖床
-        image: `/product-image/${encodeURIComponent(item.imageFilename)}`,
+        image: `/product-image/${encodeURIComponent(item.imageFilename)}${version ? `?v=${version}` : ""}`,
         imageWidth: width,
         imageHeight: height,
         inStock: item.inStock,

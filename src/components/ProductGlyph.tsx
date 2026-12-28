@@ -1,5 +1,5 @@
-import Image from "next/image";
 import type { Product } from "@/lib/store";
+import { ProductImage } from "./ProductImage";
 
 export function ProductGlyph({
   product,
@@ -17,7 +17,7 @@ export function ProductGlyph({
       className={`relative aspect-[16/9] w-full overflow-hidden rounded-md border border-[#D9CEB4] bg-[#D9CEB4]/20 ${className}`}
     >
       {/* 卡表圖是 3000×1344 的整副牌列表，用 contain 完整顯示、不裁切 */}
-      <Image
+      <ProductImage
         src={product.image}
         alt={product.name}
         fill

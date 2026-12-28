@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { Maximize2, X } from "lucide-react";
+import { ProductImage } from "./ProductImage";
 
 export function DecklistViewer({
   src,
@@ -38,13 +38,12 @@ export function DecklistViewer({
   return (
     <>
       <div className="relative overflow-hidden rounded-md border border-[#D9CEB4] bg-[#D9CEB4]/10">
-        <Image
+        <ProductImage
           src={src}
           alt={alt}
           width={width}
           height={height}
           sizes="(max-width: 1152px) 100vw, 1104px"
-          quality={90}
           className="h-auto w-full"
           priority
         />
