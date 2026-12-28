@@ -1,40 +1,25 @@
 import type { Metadata } from "next";
-import { Noto_Serif_TC, Noto_Sans_TC, JetBrains_Mono, Fraunces } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+// 字型由 @fontsource 套件自行提供；不用 next/font/google，因為 Google 有時回傳
+// Next.js 無法解析的網址，會讓 Vercel 建置失敗。對應的 CSS 變數在 globals.css。
+import "@fontsource/noto-serif-tc/500.css";
+import "@fontsource/noto-serif-tc/700.css";
+import "@fontsource/noto-serif-tc/900.css";
+import "@fontsource/noto-sans-tc/400.css";
+import "@fontsource/noto-sans-tc/500.css";
+import "@fontsource/noto-sans-tc/700.css";
+import "@fontsource/jetbrains-mono/400.css";
+import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/jetbrains-mono/700.css";
+import "@fontsource/fraunces/500.css";
+import "@fontsource/fraunces/500-italic.css";
+import "@fontsource/fraunces/600.css";
+import "@fontsource/fraunces/600-italic.css";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_URL } from "@/lib/site";
-
-const serif = Noto_Serif_TC({
-  subsets: ["latin"],
-  weight: ["500", "700", "900"],
-  variable: "--font-serif",
-  display: "swap",
-});
-
-const sans = Noto_Sans_TC({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  variable: "--font-mono",
-  display: "swap",
-});
-
-const display = Fraunces({
-  subsets: ["latin"],
-  weight: ["500", "600"],
-  style: ["italic", "normal"],
-  variable: "--font-display",
-  display: "swap",
-});
 
 const TITLE = "構築所 Deck Foundry｜PTCG實體牌組構築專門店";
 const DESCRIPTION =
@@ -123,7 +108,7 @@ export default function RootLayout({
   return (
     <html lang="zh-Hant">
       <body
-        className={`${serif.variable} ${sans.variable} ${mono.variable} ${display.variable} min-h-screen bg-[#F2ECE0] font-sans text-[#3C382F] antialiased`}
+        className="min-h-screen bg-[#F2ECE0] font-sans text-[#3C382F] antialiased"
       >
         <script
           type="application/ld+json"

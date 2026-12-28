@@ -3,6 +3,13 @@
 @tailwind utilities;
 
 :root {
+  --font-serif: "Noto Serif TC";
+  --font-sans: "Noto Sans TC";
+  --font-mono: "JetBrains Mono";
+  --font-display: "Fraunces";
+}
+
+:root {
   --color-bg: #f2ece0;
   --color-paper: #fbf8f1;
   --color-kraft: #d9ceb4;
