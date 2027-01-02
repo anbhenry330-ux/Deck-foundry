@@ -1,0 +1,46 @@
+name: Sync card images
+
+# 定時把牌組攻略用到、但還沒存到本站的官方卡圖抓下來；官方站維護或限流時
+# 只試一兩次就結束，下次再接續。有新圖才 commit，push 之後 Vercel 會自動重新部署。
+# 也可以在 GitHub Actions 頁面手動執行。
+on:
+  schedule:
+    - cron: "37 */3 * * *" # 每 3 小時一次
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-card-images
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Sync card images
+        run: node scripts/sync-card-images.mjs
+
+      - name: Commit changes
+        run: |
+          git add public/decks/cards/tw src/data/card-images.json
+          if git diff --cached --quiet; then
+            echo "沒有新的卡圖"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Auto-sync card images ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

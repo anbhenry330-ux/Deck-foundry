@@ -1,5 +1,6 @@
 // 把牌組攻略用到的官方卡圖存進 public/decks/cards/tw，網站就不受官方圖床維護或限流影響。
-// 用法：node scripts/sync-card-images.mjs（在 deck-cards.ts 新增 twId 後執行，再一起提交）
+// 由 .github/workflows/sync-card-images.yml 定時執行，deck-cards.ts 新增 twId 後也會自動補抓。
+// 也可以手動執行：node scripts/sync-card-images.mjs，再把圖片和 card-images.json 一起提交。
 // 只抓缺少的卡；官方站約 300 次請求後會擋，所以放慢速度，被擋就停下，之後重跑會接續。
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import sharp from "sharp";
@@ -17,6 +18,7 @@ const stored = new Set(await listStored());
 const queue = ids.filter((id) => !stored.has(id));
 const missing = [];
 let blocked = false;
+let failStreak = 0; // 連續失敗（逾時、回傳的不是圖片）太多次就當作官方站異常
 
 async function worker() {
   while (!blocked && queue.length) {
@@ -35,10 +37,12 @@ async function worker() {
           .webp({ quality: 90 })
           .toBuffer();
         await writeFile(`${OUT}/${id}.webp`, webp);
+        failStreak = 0;
       }
     } catch (err) {
       missing.push(id);
       console.error(`${id} 失敗：${err.message}`);
+      if (++failStreak >= 5) blocked = true;
     }
     await new Promise((r) => setTimeout(r, 400));
   }
@@ -49,4 +53,4 @@ const now = await listStored();
 await writeFile(MANIFEST, JSON.stringify(now) + "\n");
 const left = ids.filter((id) => !now.includes(id));
 console.log(`已存 ${ids.length - left.length}/${ids.length} 張${missing.length ? `；失敗：${missing.join(", ")}` : ""}`);
-process.exitCode = left.length ? 1 : 0;
+if (left.length) console.log(`還缺 ${left.length} 張，下次執行會接續`);
