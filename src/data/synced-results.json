@@ -1,5 +1,104 @@
 [
   {
+    "deckSlug": "zoroark",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/cb_fuku/status/2138547939945726126",
+    "decklistUrl": "https://ptcgtw.shop/?s=WK43623"
+  },
+  {
+    "deckSlug": "venusaur",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/ishi_card_mori/status/2138579099371426198",
+    "decklistUrl": "https://ptcgtw.shop/?s=LB60090"
+  },
+  {
+    "deckSlug": "ground-dragapult",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/OceanAwase/status/2138534825342771560",
+    "decklistUrl": "https://ptcgtw.shop/?s=VC99019"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/sanyodoTCG_komo/status/2138593629526806830",
+    "decklistUrl": "https://ptcgtw.shop/?s=AM39185"
+  },
+  {
+    "deckSlug": "blaziken-dragapult",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/simodate003/status/2138513308273758696",
+    "decklistUrl": "https://ptcgtw.shop/?s=NK85087"
+  },
+  {
+    "deckSlug": "grimmsnarl",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/TC_ykhm/status/2138541363520291008",
+    "decklistUrl": "https://ptcgtw.shop/?s=SC94628"
+  },
+  {
+    "deckSlug": "honey-serpent",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/TC_ykhm/status/2138541363520291008",
+    "decklistUrl": "https://ptcgtw.shop/?s=YF87447"
+  },
+  {
+    "deckSlug": "slowking",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/torecatown_mi/status/2138564457588838644",
+    "decklistUrl": "https://ptcgtw.shop/?s=GM37222"
+  },
+  {
+    "deckSlug": "hua-yin",
+    "date": "2027-01-01",
+    "tournamentNameZh": "ジムバトル",
+    "tournamentNameEn": "ジムバトル",
+    "region": "日本",
+    "player": "無",
+    "placement": null,
+    "standingsUrl": "https://x.com/TSUTAYA1462/status/2138567453139783917",
+    "decklistUrl": "https://ptcgtw.shop/?s=XN86248"
+  },
+  {
     "deckSlug": "blaziken-dragapult",
     "date": "2026-12-31",
     "tournamentNameZh": "ジムバトル",
